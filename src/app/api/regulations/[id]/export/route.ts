@@ -23,7 +23,7 @@ export async function GET(req: NextRequest, { params }: { params: { id: string }
       status: task.status
     }));
     if (format === "csv") {
-      return new NextResponse(createCsv(rows), {
+      return new NextResponse(createCsv(rows) as any, {
         headers: {
           "content-type": "text/csv",
           "content-disposition": `attachment; filename="${regulation.id}-summary.csv"`
@@ -31,7 +31,7 @@ export async function GET(req: NextRequest, { params }: { params: { id: string }
       });
     }
     if (format === "xlsx") {
-      return new NextResponse(createExcel(rows), {
+      return new NextResponse(createExcel(rows) as any, {
         headers: {
           "content-type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
           "content-disposition": `attachment; filename="${regulation.id}-summary.xlsx"`
@@ -56,7 +56,7 @@ export async function GET(req: NextRequest, { params }: { params: { id: string }
         body: rows.map((row) => `${row.task} - ${row.department} - ${row.status}`).join("\n")
       }
     ]);
-    return new NextResponse(pdf, {
+    return new NextResponse(pdf as any, {
       headers: {
         "content-type": "application/pdf",
         "content-disposition": `attachment; filename="${regulation.id}-summary.pdf"`

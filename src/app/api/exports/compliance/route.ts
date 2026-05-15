@@ -24,7 +24,7 @@ export async function GET(req: NextRequest) {
       dueDate: task.dueDate.toISOString()
     }));
     if (format === "csv") {
-      return new NextResponse(createCsv(rows), {
+      return new NextResponse(createCsv(rows) as any, {
         headers: {
           "content-type": "text/csv",
           "content-disposition": 'attachment; filename="compliance-report.csv"'
@@ -32,7 +32,7 @@ export async function GET(req: NextRequest) {
       });
     }
     if (format === "xlsx") {
-      return new NextResponse(createExcel(rows), {
+      return new NextResponse(createExcel(rows) as any, {
         headers: {
           "content-type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
           "content-disposition": 'attachment; filename="compliance-report.xlsx"'
@@ -46,7 +46,7 @@ export async function GET(req: NextRequest) {
         body: `${row.regulation}\n${row.department} | ${row.assignee} | ${row.priority} | Due ${row.dueDate}`
       }))
     );
-    return new NextResponse(pdf, {
+    return new NextResponse(pdf as any, {
       headers: {
         "content-type": "application/pdf",
         "content-disposition": 'attachment; filename="compliance-report.pdf"'
