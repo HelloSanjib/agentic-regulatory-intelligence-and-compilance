@@ -47,7 +47,7 @@ function heuristicAnalysis(text: string): StructuredRegulationAnalysis {
   return {
     summary,
     changes: changes.length ? changes : ["Policy obligations require review, assignment, and audit tracking."],
-    departments: [...new Set(departments)],
+    departments: Array.from(new Set(departments)),
     deadlines: lower.includes("30 days") ? ["30 days from issue date"] : ["Within the next compliance cycle"],
     complexity: Math.min(10, Math.max(3, Math.round(text.length / 800))),
     operationalImpact: lower.includes("critical") ? 9 : 6,
