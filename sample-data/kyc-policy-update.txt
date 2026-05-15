@@ -1,0 +1,6 @@
+Reserve Bank circular RBI/2026/KYC/014 introduces revised Know Your Customer controls.
+
+Banks must refresh beneficial ownership records for high-risk customers within 30 days of circular issue.
+All new onboarding journeys shall capture documentary evidence for source of funds and politically exposed person screening.
+Branches must submit weekly exception reporting to Compliance and Operations until remediation is complete.
+Failure to complete these obligations may result in supervisory action, monetary penalty, and heightened audit review.

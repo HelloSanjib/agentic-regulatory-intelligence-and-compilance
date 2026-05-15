@@ -1,0 +1,288 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum RoleName {
+  SUPER_ADMIN
+  COMPLIANCE_OFFICER
+  RISK_MANAGER
+  AUDITOR
+  DEPARTMENT_HEAD
+  EMPLOYEE
+}
+
+enum RegulationSeverity {
+  LOW
+  MEDIUM
+  HIGH
+  CRITICAL
+}
+
+enum TaskPriority {
+  LOW
+  MEDIUM
+  HIGH
+  CRITICAL
+}
+
+enum TaskStatus {
+  PENDING
+  IN_REVIEW
+  APPROVED
+  REJECTED
+  OVERDUE
+  ESCALATED
+}
+
+enum WorkflowStatus {
+  QUEUED
+  RUNNING
+  COMPLETED
+  FAILED
+}
+
+enum AgentName {
+  READER
+  RISK
+  MAP_GENERATOR
+  DEPARTMENT_ROUTING
+  AUDIT
+  EXECUTIVE_SUMMARY
+}
+
+enum NotificationType {
+  INFO
+  WARNING
+  RISK
+  TASK
+  ESCALATION
+}
+
+model Role {
+  id          String   @id @default(cuid())
+  name        RoleName @unique
+  description String
+  users       User[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Department {
+  id          String   @id @default(cuid())
+  name        String   @unique
+  description String
+  users       User[]
+  tasks       Task[]
+  regulations RegulationDepartment[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model User {
+  id                  String               @id @default(cuid())
+  name                String
+  email               String               @unique
+  passwordHash        String
+  roleId              String
+  departmentId        String?
+  role                Role                 @relation(fields: [roleId], references: [id])
+  department          Department?          @relation(fields: [departmentId], references: [id])
+  assignedTasks       Task[]               @relation("TaskAssignee")
+  authoredComments    Comment[]
+  evidenceUploads     EvidenceFile[]
+  auditLogs            AuditLog[]
+  notifications        Notification[]
+  passwordResetTokens PasswordResetToken[]
+  active              Boolean              @default(true)
+  lastLoginAt         DateTime?
+  createdAt           DateTime             @default(now())
+  updatedAt           DateTime             @updatedAt
+}
+
+model PasswordResetToken {
+  id        String   @id @default(cuid())
+  tokenHash String   @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+}
+
+model Regulation {
+  id               String                 @id @default(cuid())
+  title            String
+  regulator        String
+  sourceReference  String
+  severity         RegulationSeverity     @default(MEDIUM)
+  riskScore        Int                    @default(0)
+  summary          String                 @default("")
+  complianceDueAt  DateTime?
+  currentVersionId String?                @unique
+  currentVersion   RegulationVersion?     @relation("CurrentVersion", fields: [currentVersionId], references: [id])
+  versions         RegulationVersion[]    @relation("RegulationVersions")
+  tasks            Task[]
+  departments      RegulationDepartment[]
+  insights         AIInsight[]
+  workflows        WorkflowRun[]
+  createdAt        DateTime               @default(now())
+  updatedAt        DateTime               @updatedAt
+}
+
+model RegulationVersion {
+  id            String           @id @default(cuid())
+  regulationId  String
+  regulation    Regulation       @relation("RegulationVersions", fields: [regulationId], references: [id], onDelete: Cascade)
+  currentFor    Regulation?      @relation("CurrentVersion")
+  versionNumber Int
+  fileName      String
+  fileType      String
+  filePath      String
+  extractedText String
+  checksum      String
+  chunks        DocumentChunk[]
+  createdAt     DateTime         @default(now())
+
+  @@unique([regulationId, versionNumber])
+}
+
+model RegulationDepartment {
+  regulationId String
+  departmentId String
+  regulation   Regulation @relation(fields: [regulationId], references: [id], onDelete: Cascade)
+  department   Department @relation(fields: [departmentId], references: [id], onDelete: Cascade)
+
+  @@id([regulationId, departmentId])
+}
+
+model DocumentChunk {
+  id                  String            @id @default(cuid())
+  regulationVersionId String
+  regulationVersion   RegulationVersion @relation(fields: [regulationVersionId], references: [id], onDelete: Cascade)
+  chunkIndex          Int
+  content             String
+  embedding           Json
+  createdAt           DateTime          @default(now())
+
+  @@unique([regulationVersionId, chunkIndex])
+}
+
+model AIInsight {
+  id           String   @id @default(cuid())
+  regulationId String
+  regulation   Regulation @relation(fields: [regulationId], references: [id], onDelete: Cascade)
+  kind         String
+  payload      Json
+  confidence   Float
+  createdAt    DateTime @default(now())
+}
+
+model Task {
+  id               String       @id @default(cuid())
+  title            String
+  description      String
+  regulationId     String
+  departmentId     String
+  assignedUserId   String?
+  dueDate          DateTime
+  priority         TaskPriority
+  status           TaskStatus   @default(PENDING)
+  slaHours         Int          @default(72)
+  approvedById     String?
+  approvedAt       DateTime?
+  regulation       Regulation   @relation(fields: [regulationId], references: [id], onDelete: Cascade)
+  department       Department   @relation(fields: [departmentId], references: [id])
+  assignedUser     User?        @relation("TaskAssignee", fields: [assignedUserId], references: [id])
+  evidenceFiles    EvidenceFile[]
+  comments         Comment[]
+  createdAt        DateTime     @default(now())
+  updatedAt        DateTime     @updatedAt
+}
+
+model EvidenceFile {
+  id           String   @id @default(cuid())
+  taskId       String
+  uploadedById String
+  fileName     String
+  filePath     String
+  mimeType     String
+  fileSize     Int
+  verified     Boolean  @default(false)
+  task         Task      @relation(fields: [taskId], references: [id], onDelete: Cascade)
+  uploadedBy   User      @relation(fields: [uploadedById], references: [id])
+  createdAt    DateTime  @default(now())
+}
+
+model Comment {
+  id        String   @id @default(cuid())
+  taskId    String
+  authorId  String
+  body      String
+  task      Task     @relation(fields: [taskId], references: [id], onDelete: Cascade)
+  author    User     @relation(fields: [authorId], references: [id])
+  createdAt DateTime @default(now())
+}
+
+model WorkflowRun {
+  id           String         @id @default(cuid())
+  regulationId String
+  regulation   Regulation     @relation(fields: [regulationId], references: [id], onDelete: Cascade)
+  status       WorkflowStatus @default(QUEUED)
+  startedAt    DateTime?
+  completedAt  DateTime?
+  steps        WorkflowStep[]
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+}
+
+model WorkflowStep {
+  id            String         @id @default(cuid())
+  workflowRunId String
+  workflowRun   WorkflowRun    @relation(fields: [workflowRunId], references: [id], onDelete: Cascade)
+  agentName     AgentName
+  status        WorkflowStatus @default(QUEUED)
+  summary       String         @default("")
+  startedAt     DateTime?
+  completedAt   DateTime?
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+}
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  actorId    String?
+  actor      User?    @relation(fields: [actorId], references: [id])
+  action     String
+  entityType String
+  entityId   String
+  metadata   Json
+  ipAddress  String?
+  userAgent  String?
+  createdAt  DateTime @default(now())
+}
+
+model Notification {
+  id        String           @id @default(cuid())
+  userId    String
+  user      User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  type      NotificationType
+  title     String
+  message   String
+  readAt    DateTime?
+  createdAt DateTime         @default(now())
+}
+
+model SystemSetting {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  value     String
+  secret    Boolean  @default(false)
+  updatedBy String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: regintel
+      POSTGRES_USER: regintel
+      POSTGRES_PASSWORD: regintel
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+  app:
+    build: .
+    depends_on:
+      - db
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: postgresql://regintel:regintel@db:5432/regintel
+      JWT_SECRET: replace-with-32-plus-random-characters
+      APP_URL: http://localhost:3000
+    volumes:
+      - ./storage:/app/storage
+volumes:
+  postgres_data:

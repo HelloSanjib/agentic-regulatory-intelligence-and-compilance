@@ -1,0 +1,9 @@
+.next
+node_modules
+.env
+.env.local
+coverage
+storage/uploads/*
+storage/evidence/*
+!storage/uploads/.gitkeep
+!storage/evidence/.gitkeep

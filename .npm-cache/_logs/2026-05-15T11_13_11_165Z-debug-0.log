@@ -1,0 +1,1751 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.18.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\HP\Desktop\Canara-Bank-Hackathon\.npmrc
+5 silly config load:file:C:\Users\HP\.npmrc
+6 silly config load:file:C:\Users\HP\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--ignore-scripts"
+9 verbose logfile logs-max:10 dir:C:\Users\HP\Desktop\Canara-Bank-Hackathon\.npm-cache\_logs\2026-05-15T11_13_11_165Z-
+10 verbose logfile C:\Users\HP\Desktop\Canara-Bank-Hackathon\.npm-cache\_logs\2026-05-15T11_13_11_165Z-debug-0.log
+11 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+12 silly logfile start cleaning logs, removing 1 files
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest next@14.2.35
+16 silly packumentCache full:https://registry.npmjs.org/next cache-miss
+17 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+18 http fetch GET 200 https://registry.npmjs.org/next 526ms (cache revalidated)
+19 silly packumentCache full:https://registry.npmjs.org/next set size:30401804 disposed:false
+20 silly fetch manifest @opentelemetry/api@^1.1.0
+21 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi cache-miss
+22 http fetch GET 200 https://registry.npmjs.org/@opentelemetry%2fapi 107ms (cache revalidated)
+23 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi set size:272967 disposed:false
+24 silly fetch manifest @playwright/test@^1.41.2
+25 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest cache-miss
+26 http fetch GET 200 https://registry.npmjs.org/@playwright%2ftest 138ms (cache revalidated)
+27 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest set size:9126233 disposed:false
+28 silly fetch manifest react@18.3.1
+29 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+30 http fetch GET 200 https://registry.npmjs.org/react 82ms (cache revalidated)
+31 silly packumentCache full:https://registry.npmjs.org/react set size:6650647 disposed:false
+32 silly fetch manifest react-dom@18.3.1
+33 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+34 http fetch GET 200 https://registry.npmjs.org/react-dom 111ms (cache revalidated)
+35 silly packumentCache full:https://registry.npmjs.org/react-dom set size:8868827 disposed:false
+36 silly fetch manifest sass@^1.3.0
+37 silly packumentCache full:https://registry.npmjs.org/sass cache-miss
+38 http fetch GET 200 https://registry.npmjs.org/sass 76ms (cache revalidated)
+39 silly packumentCache full:https://registry.npmjs.org/sass set size:726244 disposed:false
+40 silly fetch manifest eslint-config-next@14.2.35
+41 silly packumentCache full:https://registry.npmjs.org/eslint-config-next cache-miss
+42 http fetch GET 200 https://registry.npmjs.org/eslint-config-next 106ms (cache revalidated)
+43 silly packumentCache full:https://registry.npmjs.org/eslint-config-next set size:6671701 disposed:false
+44 silly fetch manifest eslint@^8.57.1
+45 silly packumentCache full:https://registry.npmjs.org/eslint cache-miss
+46 http fetch GET 200 https://registry.npmjs.org/eslint 90ms (cache revalidated)
+47 silly packumentCache full:https://registry.npmjs.org/eslint set size:1990528 disposed:false
+48 silly fetch manifest typescript@^5.8.2
+49 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+50 http fetch GET 200 https://registry.npmjs.org/typescript 135ms (cache revalidated)
+51 silly packumentCache full:https://registry.npmjs.org/typescript set size:15409943 disposed:false
+52 silly placeDep ROOT eslint-config-next@14.2.35 REPLACE for: regintel-ai@1.0.0 want: 14.2.35
+53 silly placeDep ROOT next@14.2.35 REPLACE for: regintel-ai@1.0.0 want: 14.2.35
+54 silly fetch manifest @next/eslint-plugin-next@14.2.35
+55 silly packumentCache full:https://registry.npmjs.org/@next%2feslint-plugin-next cache-miss
+56 silly fetch manifest @next/env@14.2.35
+57 silly packumentCache full:https://registry.npmjs.org/@next%2fenv cache-miss
+58 silly fetch manifest @next/swc-darwin-x64@14.2.33
+59 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-x64 cache-miss
+60 silly fetch manifest @next/swc-darwin-arm64@14.2.33
+61 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 cache-miss
+62 silly fetch manifest @next/swc-linux-x64-gnu@14.2.33
+63 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-gnu cache-miss
+64 silly fetch manifest @next/swc-linux-x64-musl@14.2.33
+65 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl cache-miss
+66 silly fetch manifest @next/swc-win32-x64-msvc@14.2.33
+67 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-x64-msvc cache-miss
+68 silly fetch manifest @next/swc-linux-arm64-gnu@14.2.33
+69 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu cache-miss
+70 silly fetch manifest @next/swc-win32-ia32-msvc@14.2.33
+71 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-ia32-msvc cache-miss
+72 silly fetch manifest @next/swc-linux-arm64-musl@14.2.33
+73 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-musl cache-miss
+74 silly fetch manifest @next/swc-win32-arm64-msvc@14.2.33
+75 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc cache-miss
+76 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-x64-gnu 135ms (cache revalidated)
+77 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-gnu set size:5296143 disposed:false
+78 http fetch GET 200 https://registry.npmjs.org/@next%2feslint-plugin-next 316ms (cache revalidated)
+79 silly packumentCache full:https://registry.npmjs.org/@next%2feslint-plugin-next set size:6762712 disposed:false
+80 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-darwin-arm64 345ms (cache revalidated)
+81 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 set size:5247031 disposed:false
+82 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-x64-msvc 391ms (cache revalidated)
+83 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-x64-msvc set size:5268136 disposed:false
+84 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-x64-musl 420ms (cache revalidated)
+85 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl set size:5052203 disposed:false
+86 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu 461ms (cache revalidated)
+87 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu set size:5099293 disposed:false
+88 http fetch GET 200 https://registry.npmjs.org/@next%2fenv 491ms (cache revalidated)
+89 silly packumentCache full:https://registry.npmjs.org/@next%2fenv set size:7239737 disposed:false
+90 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc 554ms (cache revalidated)
+91 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc set size:5081320 disposed:false
+92 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm64-musl 581ms (cache revalidated)
+93 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-musl set size:5117127 disposed:false
+94 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-darwin-x64 609ms (cache revalidated)
+95 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-x64 set size:5190287 disposed:false
+96 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-ia32-msvc 772ms (cache revalidated)
+97 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-ia32-msvc set size:3201589 disposed:false
+98 silly placeDep ROOT @next/eslint-plugin-next@14.2.35 OK for: eslint-config-next@14.2.35 want: 14.2.35
+99 silly fetch manifest glob@10.3.10
+100 silly packumentCache full:https://registry.npmjs.org/glob cache-miss
+101 http fetch GET 200 https://registry.npmjs.org/glob 75ms (cache revalidated)
+102 silly packumentCache full:https://registry.npmjs.org/glob set size:469465 disposed:false
+103 silly placeDep ROOT glob@10.3.10 OK for: @next/eslint-plugin-next@14.2.35 want: 10.3.10
+104 silly fetch manifest minipass@^5.0.0 || ^6.0.2 || ^7.0.0
+105 silly packumentCache full:https://registry.npmjs.org/minipass cache-miss
+106 silly fetch manifest jackspeak@^2.3.5
+107 silly packumentCache full:https://registry.npmjs.org/jackspeak cache-miss
+108 silly fetch manifest minimatch@^9.0.1
+109 silly packumentCache full:https://registry.npmjs.org/minimatch cache-miss
+110 silly fetch manifest path-scurry@^1.10.1
+111 silly packumentCache full:https://registry.npmjs.org/path-scurry cache-miss
+112 silly fetch manifest foreground-child@^3.1.0
+113 silly packumentCache full:https://registry.npmjs.org/foreground-child cache-miss
+114 http fetch GET 200 https://registry.npmjs.org/path-scurry 100ms (cache revalidated)
+115 silly packumentCache full:https://registry.npmjs.org/path-scurry set size:117612 disposed:false
+116 http fetch GET 200 https://registry.npmjs.org/jackspeak 119ms (cache revalidated)
+117 silly packumentCache full:https://registry.npmjs.org/jackspeak set size:204267 disposed:false
+118 http fetch GET 200 https://registry.npmjs.org/foreground-child 124ms (cache revalidated)
+119 silly packumentCache full:https://registry.npmjs.org/foreground-child set size:71503 disposed:false
+120 http fetch GET 200 https://registry.npmjs.org/minimatch 128ms (cache revalidated)
+121 silly packumentCache full:https://registry.npmjs.org/minimatch set size:375282 disposed:false
+122 http fetch GET 200 https://registry.npmjs.org/minipass 134ms (cache revalidated)
+123 silly packumentCache full:https://registry.npmjs.org/minipass set size:276925 disposed:false
+124 silly placeDep ROOT foreground-child@3.3.1 OK for: glob@10.3.10 want: ^3.1.0
+125 silly placeDep ROOT jackspeak@2.3.6 OK for: glob@10.3.10 want: ^2.3.5
+126 silly placeDep node_modules/glob minimatch@9.0.9 OK for: glob@10.3.10 want: ^9.0.1
+127 silly placeDep ROOT minipass@7.1.3 OK for: glob@10.3.10 want: ^5.0.0 || ^6.0.2 || ^7.0.0
+128 silly placeDep ROOT path-scurry@1.11.1 OK for: glob@10.3.10 want: ^1.10.1
+129 silly fetch manifest signal-exit@^4.0.1
+130 silly packumentCache full:https://registry.npmjs.org/signal-exit cache-miss
+131 silly fetch manifest @isaacs/cliui@^8.0.2
+132 silly packumentCache full:https://registry.npmjs.org/@isaacs%2fcliui cache-miss
+133 silly fetch manifest @pkgjs/parseargs@^0.11.0
+134 silly packumentCache full:https://registry.npmjs.org/@pkgjs%2fparseargs cache-miss
+135 silly fetch manifest brace-expansion@^2.0.2
+136 silly packumentCache full:https://registry.npmjs.org/brace-expansion cache-miss
+137 silly fetch manifest lru-cache@^10.2.0
+138 silly packumentCache full:https://registry.npmjs.org/lru-cache cache-miss
+139 http fetch GET 200 https://registry.npmjs.org/lru-cache 88ms (cache revalidated)
+140 silly packumentCache full:https://registry.npmjs.org/lru-cache set size:443567 disposed:false
+141 http fetch GET 200 https://registry.npmjs.org/brace-expansion 102ms (cache revalidated)
+142 silly packumentCache full:https://registry.npmjs.org/brace-expansion set size:70654 disposed:false
+143 http fetch GET 200 https://registry.npmjs.org/signal-exit 107ms (cache revalidated)
+144 silly packumentCache full:https://registry.npmjs.org/signal-exit set size:53489 disposed:false
+145 http fetch GET 200 https://registry.npmjs.org/@isaacs%2fcliui 115ms (cache revalidated)
+146 silly packumentCache full:https://registry.npmjs.org/@isaacs%2fcliui set size:12263 disposed:false
+147 http fetch GET 200 https://registry.npmjs.org/@pkgjs%2fparseargs 118ms (cache revalidated)
+148 silly packumentCache full:https://registry.npmjs.org/@pkgjs%2fparseargs set size:51085 disposed:false
+149 silly placeDep ROOT signal-exit@4.1.0 OK for: foreground-child@3.3.1 want: ^4.0.1
+150 silly placeDep ROOT @isaacs/cliui@8.0.2 OK for: jackspeak@2.3.6 want: ^8.0.2
+151 silly placeDep ROOT @pkgjs/parseargs@0.11.0 OK for: jackspeak@2.3.6 want: ^0.11.0
+152 silly fetch manifest wrap-ansi@^8.1.0
+153 silly packumentCache full:https://registry.npmjs.org/wrap-ansi cache-miss
+154 silly fetch manifest strip-ansi@^7.0.1
+155 silly packumentCache full:https://registry.npmjs.org/strip-ansi cache-miss
+156 silly fetch manifest string-width@^5.1.2
+157 silly packumentCache full:https://registry.npmjs.org/string-width cache-miss
+158 silly fetch manifest wrap-ansi-cjs@npm:wrap-ansi@^7.0.0
+159 silly packumentCache full:https://registry.npmjs.org/wrap-ansi cache-miss
+160 silly fetch manifest strip-ansi-cjs@npm:strip-ansi@^6.0.1
+161 silly packumentCache full:https://registry.npmjs.org/strip-ansi cache-miss
+162 silly fetch manifest string-width-cjs@npm:string-width@^4.2.0
+163 silly packumentCache full:https://registry.npmjs.org/string-width cache-miss
+164 http fetch GET 200 https://registry.npmjs.org/wrap-ansi 95ms (cache revalidated)
+165 silly packumentCache full:https://registry.npmjs.org/wrap-ansi set size:55299 disposed:false
+166 http fetch GET 200 https://registry.npmjs.org/string-width 100ms (cache revalidated)
+167 silly packumentCache full:https://registry.npmjs.org/string-width set size:70381 disposed:false
+168 http fetch GET 200 https://registry.npmjs.org/string-width 110ms (cache revalidated)
+169 silly packumentCache full:https://registry.npmjs.org/string-width set size:70381 disposed:false
+170 silly packumentCache full:https://registry.npmjs.org/string-width dispose
+171 http fetch GET 200 https://registry.npmjs.org/strip-ansi 113ms (cache revalidated)
+172 silly packumentCache full:https://registry.npmjs.org/strip-ansi set size:44998 disposed:false
+173 http fetch GET 200 https://registry.npmjs.org/strip-ansi 113ms (cache revalidated)
+174 silly packumentCache full:https://registry.npmjs.org/strip-ansi set size:44998 disposed:false
+175 silly packumentCache full:https://registry.npmjs.org/strip-ansi dispose
+176 http fetch GET 200 https://registry.npmjs.org/wrap-ansi 114ms (cache revalidated)
+177 silly packumentCache full:https://registry.npmjs.org/wrap-ansi set size:55299 disposed:false
+178 silly packumentCache full:https://registry.npmjs.org/wrap-ansi dispose
+179 silly placeDep ROOT string-width@5.1.2 OK for: @isaacs/cliui@8.0.2 want: ^5.1.2
+180 silly placeDep ROOT string-width-cjs@4.2.3 OK for: @isaacs/cliui@8.0.2 want: npm:string-width@^4.2.0
+181 silly placeDep node_modules/@isaacs/cliui strip-ansi@7.2.0 OK for: @isaacs/cliui@8.0.2 want: ^7.0.1
+182 silly placeDep ROOT strip-ansi-cjs@6.0.1 OK for: @isaacs/cliui@8.0.2 want: npm:strip-ansi@^6.0.1
+183 silly placeDep ROOT wrap-ansi@8.1.0 OK for: @isaacs/cliui@8.0.2 want: ^8.1.0
+184 silly placeDep ROOT wrap-ansi-cjs@7.0.0 OK for: @isaacs/cliui@8.0.2 want: npm:wrap-ansi@^7.0.0
+185 silly fetch manifest eastasianwidth@^0.2.0
+186 silly packumentCache full:https://registry.npmjs.org/eastasianwidth cache-miss
+187 silly fetch manifest emoji-regex@^8.0.0
+188 silly packumentCache full:https://registry.npmjs.org/emoji-regex cache-miss
+189 silly fetch manifest is-fullwidth-code-point@^3.0.0
+190 silly packumentCache full:https://registry.npmjs.org/is-fullwidth-code-point cache-miss
+191 silly fetch manifest ansi-regex@^6.2.2
+192 silly packumentCache full:https://registry.npmjs.org/ansi-regex cache-miss
+193 silly fetch manifest ansi-styles@^6.1.0
+194 silly packumentCache full:https://registry.npmjs.org/ansi-styles cache-miss
+195 silly fetch manifest ansi-styles@^4.0.0
+196 silly packumentCache full:https://registry.npmjs.org/ansi-styles cache-miss
+197 silly fetch manifest string-width@^4.1.0
+198 silly packumentCache full:https://registry.npmjs.org/string-width cache-hit
+199 http fetch GET 200 https://registry.npmjs.org/is-fullwidth-code-point 94ms (cache revalidated)
+200 silly packumentCache full:https://registry.npmjs.org/is-fullwidth-code-point set size:14578 disposed:false
+201 http fetch GET 200 https://registry.npmjs.org/eastasianwidth 106ms (cache revalidated)
+202 silly packumentCache full:https://registry.npmjs.org/eastasianwidth set size:7890 disposed:false
+203 http fetch GET 200 https://registry.npmjs.org/ansi-styles 105ms (cache revalidated)
+204 silly packumentCache full:https://registry.npmjs.org/ansi-styles set size:63233 disposed:false
+205 http fetch GET 200 https://registry.npmjs.org/ansi-styles 109ms (cache revalidated)
+206 silly packumentCache full:https://registry.npmjs.org/ansi-styles set size:63233 disposed:false
+207 silly packumentCache full:https://registry.npmjs.org/ansi-styles dispose
+208 http fetch GET 200 https://registry.npmjs.org/emoji-regex 114ms (cache revalidated)
+209 silly packumentCache full:https://registry.npmjs.org/emoji-regex set size:89064 disposed:false
+210 http fetch GET 200 https://registry.npmjs.org/ansi-regex 115ms (cache revalidated)
+211 silly packumentCache full:https://registry.npmjs.org/ansi-regex set size:43572 disposed:false
+212 silly placeDep ROOT @next/env@14.2.35 OK for: next@14.2.35 want: 14.2.35
+213 silly placeDep ROOT @next/swc-darwin-arm64@14.2.33 OK for: next@14.2.35 want: 14.2.33
+214 silly placeDep ROOT @next/swc-darwin-x64@14.2.33 OK for: next@14.2.35 want: 14.2.33
+215 silly placeDep ROOT @next/swc-linux-arm64-gnu@14.2.33 OK for: next@14.2.35 want: 14.2.33
+216 silly placeDep ROOT @next/swc-linux-arm64-musl@14.2.33 OK for: next@14.2.35 want: 14.2.33
+217 silly placeDep ROOT @next/swc-linux-x64-gnu@14.2.33 OK for: next@14.2.35 want: 14.2.33
+218 silly placeDep ROOT @next/swc-linux-x64-musl@14.2.33 OK for: next@14.2.35 want: 14.2.33
+219 silly placeDep ROOT @next/swc-win32-arm64-msvc@14.2.33 OK for: next@14.2.35 want: 14.2.33
+220 silly placeDep ROOT @next/swc-win32-ia32-msvc@14.2.33 OK for: next@14.2.35 want: 14.2.33
+221 silly placeDep ROOT @next/swc-win32-x64-msvc@14.2.33 OK for: next@14.2.35 want: 14.2.33
+222 silly placeDep ROOT lru-cache@10.4.3 OK for: path-scurry@1.11.1 want: ^10.2.0
+223 silly placeDep ROOT eastasianwidth@0.2.0 OK for: string-width@5.1.2 want: ^0.2.0
+224 silly placeDep node_modules/string-width strip-ansi@7.2.0 OK for: string-width@5.1.2 want: ^7.0.1
+225 silly placeDep node_modules/string-width-cjs emoji-regex@8.0.0 OK for: string-width@4.2.3 want: ^8.0.0
+226 silly placeDep ROOT is-fullwidth-code-point@3.0.0 OK for: string-width@4.2.3 want: ^3.0.0
+227 silly placeDep node_modules/wrap-ansi ansi-styles@6.2.3 OK for: wrap-ansi@8.1.0 want: ^6.1.0
+228 silly placeDep node_modules/wrap-ansi strip-ansi@7.2.0 OK for: wrap-ansi@8.1.0 want: ^7.0.1
+229 silly placeDep node_modules/wrap-ansi-cjs ansi-styles@4.3.0 OK for: wrap-ansi@7.0.0 want: ^4.0.0
+230 silly placeDep node_modules/wrap-ansi-cjs string-width@4.2.3 OK for: wrap-ansi@7.0.0 want: ^4.1.0
+231 silly placeDep node_modules/@isaacs/cliui ansi-regex@6.2.2 OK for: strip-ansi@7.2.0 want: ^6.2.2
+232 silly placeDep node_modules/glob brace-expansion@2.1.0 OK for: minimatch@9.0.9 want: ^2.0.2
+233 silly placeDep node_modules/string-width ansi-regex@6.2.2 OK for: strip-ansi@7.2.0 want: ^6.2.2
+234 silly placeDep node_modules/wrap-ansi-cjs emoji-regex@8.0.0 OK for: string-width@4.2.3 want: ^8.0.0
+235 silly placeDep node_modules/wrap-ansi ansi-regex@6.2.2 OK for: strip-ansi@7.2.0 want: ^6.2.2
+236 warn EBADENGINE Unsupported engine {
+236 warn EBADENGINE   package: 'eslint-visitor-keys@5.0.1',
+236 warn EBADENGINE   required: { node: '^20.19.0 || ^22.13.0 || >=24' },
+236 warn EBADENGINE   current: { node: 'v20.18.0', npm: '10.8.2' }
+236 warn EBADENGINE }
+237 silly reify mark retired [
+237 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\eslint-config-next'
+237 silly reify ]
+238 silly reify mark retired [
+238 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\next',
+238 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\.bin\\next',
+238 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\.bin\\next.cmd',
+238 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\.bin\\next.ps1'
+238 silly reify ]
+239 silly reify mark retired [
+239 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\env'
+239 silly reify ]
+240 silly reify mark retired [
+240 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\swc-win32-x64-msvc'
+240 silly reify ]
+241 silly reify mark retired [
+241 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\eslint-plugin-next'
+241 silly reify ]
+242 silly reify moves {
+242 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\eslint-config-next': 'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\.eslint-config-next-s3N4sbCT',
+242 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\next': 'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\.next-Gi53kp1p',
+242 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\.bin\\next': 'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\.bin\\.next-ZJJzeNnW',
+242 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\.bin\\next.cmd': 'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\.bin\\.next.cmd-CfPsBddP',
+242 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\.bin\\next.ps1': 'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\.bin\\.next.ps1-puJJWwXi',
+242 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\env': 'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\.env-PzLT9tWe',
+242 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\swc-win32-x64-msvc': 'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\.swc-win32-x64-msvc-sTzeuUsj',
+242 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\eslint-plugin-next': 'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\.eslint-plugin-next-IZAH0OPT'
+242 silly reify }
+243 silly audit bulk request {
+243 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+243 silly audit   '@babel/runtime': [ '7.29.2' ],
+243 silly audit   '@cfworker/json-schema': [ '4.1.1' ],
+243 silly audit   '@emnapi/core': [ '1.10.0' ],
+243 silly audit   '@emnapi/runtime': [ '1.10.0' ],
+243 silly audit   '@emnapi/wasi-threads': [ '1.2.1' ],
+243 silly audit   '@esbuild/aix-ppc64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/android-arm': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/android-arm64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/android-x64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/darwin-arm64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/darwin-x64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/freebsd-arm64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/freebsd-x64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/linux-arm': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/linux-arm64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/linux-ia32': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/linux-loong64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/linux-mips64el': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/linux-ppc64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/linux-riscv64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/linux-s390x': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/linux-x64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/netbsd-arm64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/netbsd-x64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/openbsd-arm64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/openbsd-x64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/openharmony-arm64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/sunos-x64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/win32-arm64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/win32-ia32': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@esbuild/win32-x64': [ '0.28.0', '0.25.12' ],
+243 silly audit   '@eslint-community/eslint-utils': [ '4.9.1' ],
+243 silly audit   '@eslint-community/regexpp': [ '4.12.2' ],
+243 silly audit   '@eslint/eslintrc': [ '2.1.4' ],
+243 silly audit   '@eslint/js': [ '8.57.1' ],
+243 silly audit   '@humanwhocodes/config-array': [ '0.13.0' ],
+243 silly audit   '@humanwhocodes/module-importer': [ '1.0.1' ],
+243 silly audit   '@humanwhocodes/object-schema': [ '2.0.3' ],
+243 silly audit   'ansi-regex': [ '5.0.1', '6.2.2' ],
+243 silly audit   'strip-ansi': [ '6.0.1', '7.2.0' ],
+243 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+243 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+243 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+243 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+243 silly audit   '@langchain/core': [ '0.3.80' ],
+243 silly audit   '@langchain/openai': [ '0.4.9' ],
+243 silly audit   '@langchain/textsplitters': [ '0.1.0' ],
+243 silly audit   '@napi-rs/wasm-runtime': [ '0.2.12' ],
+243 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+243 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+243 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+243 silly audit   '@nolyfill/is-core-module': [ '1.0.39' ],
+243 silly audit   '@prisma/client': [ '6.19.3' ],
+243 silly audit   '@prisma/config': [ '6.19.3' ],
+243 silly audit   '@prisma/debug': [ '6.19.3' ],
+243 silly audit   '@prisma/engines': [ '6.19.3' ],
+243 silly audit   '@prisma/engines-version': [ '7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7' ],
+243 silly audit   '@prisma/fetch-engine': [ '6.19.3' ],
+243 silly audit   '@prisma/get-platform': [ '6.19.3' ],
+243 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-android-arm64': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-darwin-arm64': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-darwin-x64': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-freebsd-x64': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-openbsd-x64': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.60.4' ],
+243 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.60.4' ],
+243 silly audit   '@rtsao/scc': [ '1.1.0' ],
+243 silly audit   '@rushstack/eslint-patch': [ '1.16.1' ],
+243 silly audit   '@standard-schema/spec': [ '1.1.0' ],
+243 silly audit   '@swc/counter': [ '0.1.3' ],
+243 silly audit   '@swc/helpers': [ '0.5.5', '0.5.21' ],
+243 silly audit   '@tybys/wasm-util': [ '0.10.2' ],
+243 silly audit   '@types/bcryptjs': [ '2.4.6' ],
+243 silly audit   '@types/chai': [ '5.2.3' ],
+243 silly audit   '@types/d3-array': [ '3.2.2' ],
+243 silly audit   '@types/d3-color': [ '3.1.3' ],
+243 silly audit   '@types/d3-ease': [ '3.0.2' ],
+243 silly audit   '@types/d3-interpolate': [ '3.0.4' ],
+243 silly audit   '@types/d3-path': [ '3.1.1' ],
+243 silly audit   '@types/d3-scale': [ '4.0.9' ],
+243 silly audit   '@types/d3-shape': [ '3.1.8' ],
+243 silly audit   '@types/d3-time': [ '3.0.4' ],
+243 silly audit   '@types/d3-timer': [ '3.0.2' ],
+243 silly audit   '@types/deep-eql': [ '4.0.2' ],
+243 silly audit   '@types/estree': [ '1.0.9', '1.0.8' ],
+243 silly audit   '@types/json5': [ '0.0.29' ],
+243 silly audit   '@types/node': [ '22.19.19', '18.19.130' ],
+243 silly audit   '@types/node-fetch': [ '2.6.13' ],
+243 silly audit   '@types/nodemailer': [ '6.4.23' ],
+243 silly audit   '@types/pdf-parse': [ '1.1.5' ],
+243 silly audit   '@types/pdfkit': [ '0.17.6' ],
+243 silly audit   '@types/prop-types': [ '15.7.15' ],
+243 silly audit   '@types/react': [ '18.3.28' ],
+243 silly audit   '@types/react-dom': [ '18.3.7' ],
+243 silly audit   '@types/retry': [ '0.12.0' ],
+243 silly audit   '@types/uuid': [ '10.0.0' ],
+243 silly audit   '@typescript-eslint/eslint-plugin': [ '8.59.3' ],
+243 silly audit   ignore: [ '7.0.5', '5.3.2' ],
+243 silly audit   '@typescript-eslint/parser': [ '8.59.3' ],
+243 silly audit   '@typescript-eslint/project-service': [ '8.59.3' ],
+243 silly audit   '@typescript-eslint/scope-manager': [ '8.59.3' ],
+243 silly audit   '@typescript-eslint/tsconfig-utils': [ '8.59.3' ],
+243 silly audit   '@typescript-eslint/type-utils': [ '8.59.3' ],
+243 silly audit   '@typescript-eslint/types': [ '8.59.3' ],
+243 silly audit   '@typescript-eslint/typescript-estree': [ '8.59.3' ],
+243 silly audit   'balanced-match': [ '4.0.4', '1.0.2' ],
+243 silly audit   'brace-expansion': [ '5.0.6', '1.1.14', '2.1.0' ],
+243 silly audit   minimatch: [ '10.2.5', '3.1.5', '9.0.9' ],
+243 silly audit   '@typescript-eslint/utils': [ '8.59.3' ],
+243 silly audit   '@typescript-eslint/visitor-keys': [ '8.59.3' ],
+243 silly audit   'eslint-visitor-keys': [ '5.0.1', '3.4.3' ],
+243 silly audit   '@ungap/structured-clone': [ '1.3.1' ],
+243 silly audit   '@unrs/resolver-binding-android-arm-eabi': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-android-arm64': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-darwin-arm64': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-darwin-x64': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-freebsd-x64': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-linux-arm-gnueabihf': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-linux-arm-musleabihf': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-linux-arm64-gnu': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-linux-arm64-musl': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-linux-ppc64-gnu': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-linux-riscv64-gnu': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-linux-riscv64-musl': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-linux-s390x-gnu': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-linux-x64-gnu': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-linux-x64-musl': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-wasm32-wasi': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-win32-arm64-msvc': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-win32-ia32-msvc': [ '1.11.1' ],
+243 silly audit   '@unrs/resolver-binding-win32-x64-msvc': [ '1.11.1' ],
+243 silly audit   '@vitest/expect': [ '3.2.4' ],
+243 silly audit   '@vitest/mocker': [ '3.2.4' ],
+243 silly audit   '@vitest/pretty-format': [ '3.2.4' ],
+243 silly audit   '@vitest/runner': [ '3.2.4' ],
+243 silly audit   '@vitest/snapshot': [ '3.2.4' ],
+243 silly audit   '@vitest/spy': [ '3.2.4' ],
+243 silly audit   '@vitest/utils': [ '3.2.4' ],
+243 silly audit   '@xmldom/xmldom': [ '0.8.13' ],
+243 silly audit   'abort-controller': [ '3.0.0' ],
+243 silly audit   acorn: [ '8.16.0' ],
+243 silly audit   'acorn-jsx': [ '5.3.2' ],
+243 silly audit   'adler-32': [ '1.3.1' ],
+243 silly audit   agentkeepalive: [ '4.6.0' ],
+243 silly audit   ajv: [ '6.15.0' ],
+243 silly audit   'ansi-styles': [ '5.2.0', '4.3.0', '6.2.3' ],
+243 silly audit   'any-promise': [ '1.3.0' ],
+243 silly audit   anymatch: [ '3.1.3' ],
+243 silly audit   arg: [ '5.0.2' ],
+243 silly audit   argparse: [ '2.0.1', '1.0.10' ],
+243 silly audit   'aria-query': [ '5.3.2' ],
+243 silly audit   'array-buffer-byte-length': [ '1.0.2' ],
+243 silly audit   'array-includes': [ '3.1.9' ],
+243 silly audit   'array.prototype.findlast': [ '1.2.5' ],
+243 silly audit   'array.prototype.findlastindex': [ '1.2.6' ],
+243 silly audit   'array.prototype.flat': [ '1.3.3' ],
+243 silly audit   'array.prototype.flatmap': [ '1.3.3' ],
+243 silly audit   'array.prototype.tosorted': [ '1.1.4' ],
+243 silly audit   'arraybuffer.prototype.slice': [ '1.0.4' ],
+243 silly audit   'assertion-error': [ '2.0.1' ],
+243 silly audit   'ast-types-flow': [ '0.0.8' ],
+243 silly audit   'async-function': [ '1.0.0' ],
+243 silly audit   asynckit: [ '0.4.0' ],
+243 silly audit   autoprefixer: [ '10.5.0' ],
+243 silly audit   'available-typed-arrays': [ '1.0.7' ],
+243 silly audit   'axe-core': [ '4.11.4' ],
+243 silly audit   'axobject-query': [ '4.1.0' ],
+243 silly audit   'base64-js': [ '1.5.1', '0.0.8' ],
+243 silly audit   'baseline-browser-mapping': [ '2.10.29' ],
+243 silly audit   bcryptjs: [ '3.0.3' ],
+243 silly audit   'binary-extensions': [ '2.3.0' ],
+243 silly audit   bluebird: [ '3.4.7' ],
+243 silly audit   braces: [ '3.0.3' ],
+243 silly audit   brotli: [ '1.3.3' ],
+243 silly audit   'browserify-zlib': [ '0.2.0' ],
+243 silly audit   browserslist: [ '4.28.2' ],
+243 silly audit   busboy: [ '1.6.0' ],
+243 silly audit   c12: [ '3.1.0' ],
+243 silly audit   cac: [ '6.7.14' ],
+243 silly audit   'call-bind': [ '1.0.9' ],
+243 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+243 silly audit   'call-bound': [ '1.0.4' ],
+243 silly audit   callsites: [ '3.1.0' ],
+243 silly audit   camelcase: [ '6.3.0' ],
+243 silly audit   'camelcase-css': [ '2.0.1' ],
+243 silly audit   'caniuse-lite': [ '1.0.30001792' ],
+243 silly audit   cfb: [ '1.2.2' ],
+243 silly audit   chai: [ '5.3.3' ],
+243 silly audit   chalk: [ '4.1.2' ],
+243 silly audit   'check-error': [ '2.1.3' ],
+243 silly audit   chokidar: [ '4.0.3', '3.6.0' ],
+243 silly audit   citty: [ '0.1.6', '0.2.2' ],
+243 silly audit   'client-only': [ '0.0.1' ],
+243 silly audit   clone: [ '2.1.2' ],
+243 silly audit   clsx: [ '2.1.1' ],
+243 silly audit   codepage: [ '1.15.0' ],
+243 silly audit   'color-convert': [ '2.0.1' ],
+243 silly audit   'color-name': [ '1.1.4' ],
+243 silly audit   'combined-stream': [ '1.0.8' ],
+243 silly audit   commander: [ '4.1.1' ],
+243 silly audit   'concat-map': [ '0.0.1' ],
+243 silly audit   confbox: [ '0.2.4' ],
+243 silly audit   consola: [ '3.4.2' ],
+243 silly audit   'console-table-printer': [ '2.15.0' ],
+243 silly audit   'core-util-is': [ '1.0.3' ],
+243 silly audit   'crc-32': [ '1.2.2' ],
+243 silly audit   'cross-spawn': [ '7.0.6' ],
+243 silly audit   'crypto-js': [ '4.2.0' ],
+243 silly audit   cssesc: [ '3.0.0' ],
+243 silly audit   csstype: [ '3.2.3' ],
+243 silly audit   'd3-array': [ '3.2.4' ],
+243 silly audit   'd3-color': [ '3.1.0' ],
+243 silly audit   'd3-ease': [ '3.0.1' ],
+243 silly audit   'd3-format': [ '3.1.2' ],
+243 silly audit   'd3-interpolate': [ '3.0.1' ],
+243 silly audit   'd3-path': [ '3.1.0' ],
+243 silly audit   'd3-scale': [ '4.0.2' ],
+243 silly audit   'd3-shape': [ '3.2.0' ],
+243 silly audit   'd3-time': [ '3.1.0' ],
+243 silly audit   'd3-time-format': [ '4.1.0' ],
+243 silly audit   'd3-timer': [ '3.0.1' ],
+243 silly audit   'damerau-levenshtein': [ '1.0.8' ],
+243 silly audit   'data-view-buffer': [ '1.0.2' ],
+243 silly audit   'data-view-byte-length': [ '1.0.2' ],
+243 silly audit   'data-view-byte-offset': [ '1.0.1' ],
+243 silly audit   'date-fns': [ '4.1.0' ],
+243 silly audit   debug: [ '4.4.3', '3.2.7' ],
+243 silly audit   decamelize: [ '1.2.0' ],
+243 silly audit   'decimal.js-light': [ '2.5.1' ],
+243 silly audit   'deep-eql': [ '5.0.2' ],
+243 silly audit   'deep-is': [ '0.1.4' ],
+243 silly audit   'deepmerge-ts': [ '7.1.5' ],
+243 silly audit   'define-data-property': [ '1.1.4' ],
+243 silly audit   'define-properties': [ '1.2.1' ],
+243 silly audit   defu: [ '6.1.7' ],
+243 silly audit   'delayed-stream': [ '1.0.0' ],
+243 silly audit   destr: [ '2.0.5' ],
+243 silly audit   dfa: [ '1.2.0' ],
+243 silly audit   didyoumean: [ '1.2.2' ],
+243 silly audit   diff: [ '7.0.0' ],
+243 silly audit   'dingbat-to-unicode': [ '1.0.1' ],
+243 silly audit   dlv: [ '1.1.3' ],
+243 silly audit   doctrine: [ '3.0.0', '2.1.0' ],
+243 silly audit   'dom-helpers': [ '5.2.1' ],
+243 silly audit   dotenv: [ '16.6.1' ],
+243 silly audit   duck: [ '0.1.12' ],
+243 silly audit   'dunder-proto': [ '1.0.1' ],
+243 silly audit   effect: [ '3.21.0' ],
+243 silly audit   'electron-to-chromium': [ '1.5.356' ],
+243 silly audit   'emoji-regex': [ '9.2.2', '8.0.0' ],
+243 silly audit   empathic: [ '2.0.0' ],
+243 silly audit   'es-abstract': [ '1.24.2' ],
+243 silly audit   'es-define-property': [ '1.0.1' ],
+243 silly audit   'es-errors': [ '1.3.0' ],
+243 silly audit   'es-iterator-helpers': [ '1.3.2' ],
+243 silly audit   'es-module-lexer': [ '1.7.0' ],
+243 silly audit   'es-object-atoms': [ '1.1.1' ],
+243 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+243 silly audit   'es-shim-unscopables': [ '1.1.0' ],
+243 silly audit   'es-to-primitive': [ '1.3.0' ],
+243 silly audit   esbuild: [ '0.28.0', '0.25.12' ],
+243 silly audit   escalade: [ '3.2.0' ],
+243 silly audit   'escape-string-regexp': [ '4.0.0' ],
+243 silly audit   eslint: [ '8.57.1' ],
+243 silly audit   'eslint-import-resolver-node': [ '0.3.10' ],
+243 silly audit   'eslint-import-resolver-typescript': [ '3.10.1' ],
+243 silly audit   'eslint-module-utils': [ '2.12.1' ],
+243 silly audit   'eslint-plugin-import': [ '2.32.0' ],
+243 silly audit   semver: [ '6.3.1', '7.8.0' ],
+243 silly audit   'eslint-plugin-jsx-a11y': [ '6.10.2' ],
+243 silly audit   'eslint-plugin-react': [ '7.37.5' ],
+243 silly audit   'eslint-plugin-react-hooks': [ '5.0.0-canary-7118f5dd7-20230705' ],
+243 silly audit   'eslint-scope': [ '7.2.2' ],
+243 silly audit   espree: [ '9.6.1' ],
+243 silly audit   esquery: [ '1.7.0' ],
+243 silly audit   esrecurse: [ '4.3.0' ],
+243 silly audit   estraverse: [ '5.3.0' ],
+243 silly audit   'estree-walker': [ '3.0.3' ],
+243 silly audit   esutils: [ '2.0.3' ],
+243 silly audit   'event-target-shim': [ '5.0.1' ],
+243 silly audit   eventemitter3: [ '4.0.7' ],
+243 silly audit   'expect-type': [ '1.3.0' ],
+243 silly audit   exsolve: [ '1.0.8' ],
+243 silly audit   'fast-check': [ '3.23.2' ],
+243 silly audit   'fast-deep-equal': [ '3.1.3' ],
+243 silly audit   'fast-equals': [ '5.4.0' ],
+243 silly audit   'fast-glob': [ '3.3.3' ],
+243 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+243 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+243 silly audit   'fast-levenshtein': [ '2.0.6' ],
+243 silly audit   fastq: [ '1.20.1' ],
+243 silly audit   'file-entry-cache': [ '6.0.1' ],
+243 silly audit   'fill-range': [ '7.1.1' ],
+243 silly audit   'find-up': [ '5.0.0' ],
+243 silly audit   'flat-cache': [ '3.2.0' ],
+243 silly audit   flatted: [ '3.4.2' ],
+243 silly audit   fontkit: [ '2.0.4' ],
+243 silly audit   'for-each': [ '0.3.5' ],
+243 silly audit   'form-data': [ '4.0.5' ],
+243 silly audit   'form-data-encoder': [ '1.7.2' ],
+243 silly audit   'formdata-node': [ '4.4.1' ],
+243 silly audit   frac: [ '1.1.2' ],
+243 silly audit   'fraction.js': [ '5.3.4' ],
+243 silly audit   'framer-motion': [ '12.38.0' ],
+243 silly audit   'fs.realpath': [ '1.0.0' ],
+243 silly audit   fsevents: [ '2.3.3' ],
+243 silly audit   'function-bind': [ '1.1.2' ],
+243 silly audit   'function.prototype.name': [ '1.1.8' ],
+243 silly audit   'functions-have-names': [ '1.2.3' ],
+243 silly audit   'generator-function': [ '2.0.1' ],
+243 silly audit   'get-intrinsic': [ '1.3.0' ],
+243 silly audit   'get-proto': [ '1.0.1' ],
+243 silly audit   'get-symbol-description': [ '1.1.0' ],
+243 silly audit   'get-tsconfig': [ '4.14.0' ],
+243 silly audit   giget: [ '2.0.0' ],
+243 silly audit   glob: [ '7.2.3', '10.3.10' ],
+243 silly audit   globals: [ '13.24.0' ],
+243 silly audit   globalthis: [ '1.0.4' ],
+243 silly audit   gopd: [ '1.2.0' ],
+243 silly audit   'graceful-fs': [ '4.2.11' ],
+243 silly audit   graphemer: [ '1.4.0' ],
+243 silly audit   'has-bigints': [ '1.1.0' ],
+243 silly audit   'has-flag': [ '4.0.0' ],
+243 silly audit   'has-property-descriptors': [ '1.0.2' ],
+243 silly audit   'has-proto': [ '1.2.0' ],
+243 silly audit   'has-symbols': [ '1.1.0' ],
+243 silly audit   'has-tostringtag': [ '1.0.2' ],
+243 silly audit   hasown: [ '2.0.3' ],
+243 silly audit   'humanize-ms': [ '1.2.1' ],
+243 silly audit   immediate: [ '3.0.6' ],
+243 silly audit   'import-fresh': [ '3.3.1' ],
+243 silly audit   imurmurhash: [ '0.1.4' ],
+243 silly audit   inflight: [ '1.0.6' ],
+243 silly audit   inherits: [ '2.0.4' ],
+243 silly audit   'internal-slot': [ '1.1.0' ],
+243 silly audit   internmap: [ '2.0.3' ],
+243 silly audit   'is-array-buffer': [ '3.0.5' ],
+243 silly audit   'is-async-function': [ '2.1.1' ],
+243 silly audit   'is-bigint': [ '1.1.0' ],
+243 silly audit   'is-binary-path': [ '2.1.0' ],
+243 silly audit   'is-boolean-object': [ '1.2.2' ],
+243 silly audit   'is-bun-module': [ '2.0.0' ],
+243 silly audit   'is-callable': [ '1.2.7' ],
+243 silly audit   'is-core-module': [ '2.16.2' ],
+243 silly audit   'is-data-view': [ '1.0.2' ],
+243 silly audit   'is-date-object': [ '1.1.0' ],
+243 silly audit   'is-extglob': [ '2.1.1' ],
+243 silly audit   'is-finalizationregistry': [ '1.1.1' ],
+243 silly audit   'is-generator-function': [ '1.1.2' ],
+243 silly audit   'is-glob': [ '4.0.3' ],
+243 silly audit   'is-map': [ '2.0.3' ],
+243 silly audit   'is-negative-zero': [ '2.0.3' ],
+243 silly audit   'is-number': [ '7.0.0' ],
+243 silly audit   'is-number-object': [ '1.1.1' ],
+243 silly audit   'is-path-inside': [ '3.0.3' ],
+243 silly audit   'is-regex': [ '1.2.1' ],
+243 silly audit   'is-set': [ '2.0.3' ],
+243 silly audit   'is-shared-array-buffer': [ '1.0.4' ],
+243 silly audit   'is-string': [ '1.1.1' ],
+243 silly audit   'is-symbol': [ '1.1.1' ],
+243 silly audit   'is-typed-array': [ '1.1.15' ],
+243 silly audit   'is-weakmap': [ '2.0.2' ],
+243 silly audit   'is-weakref': [ '1.1.1' ],
+243 silly audit   'is-weakset': [ '2.0.4' ],
+243 silly audit   isarray: [ '1.0.0', '2.0.5' ],
+243 silly audit   isexe: [ '2.0.0' ],
+243 silly audit   'iterator.prototype': [ '1.1.5' ],
+243 silly audit   jiti: [ '2.7.0', '1.21.7' ],
+243 silly audit   jose: [ '6.2.3' ],
+243 silly audit   'jpeg-exif': [ '1.1.4' ],
+243 silly audit   'js-tiktoken': [ '1.0.21' ],
+243 silly audit   'js-tokens': [ '4.0.0', '9.0.1' ],
+243 silly audit   'js-yaml': [ '4.1.1' ],
+243 silly audit   'json-buffer': [ '3.0.1' ],
+243 silly audit   'json-schema-traverse': [ '0.4.1' ],
+243 silly audit   'json-stable-stringify-without-jsonify': [ '1.0.1' ],
+243 silly audit   json5: [ '1.0.2' ],
+243 silly audit   'jsx-ast-utils': [ '3.3.5' ],
+243 silly audit   jszip: [ '3.10.1' ],
+243 silly audit   keyv: [ '4.5.4' ],
+243 silly audit   langsmith: [ '0.3.87' ],
+243 silly audit   'language-subtag-registry': [ '0.3.23' ],
+243 silly audit   'language-tags': [ '1.0.9' ],
+243 silly audit   levn: [ '0.4.1' ],
+243 silly audit   lie: [ '3.3.0' ],
+243 silly audit   lilconfig: [ '3.1.3' ],
+243 silly audit   linebreak: [ '1.1.0' ],
+243 silly audit   'lines-and-columns': [ '1.2.4' ],
+243 silly audit   'locate-path': [ '6.0.0' ],
+243 silly audit   lodash: [ '4.18.1' ],
+243 silly audit   'lodash.merge': [ '4.6.2' ],
+243 silly audit   'loose-envify': [ '1.4.0' ],
+243 silly audit   lop: [ '0.4.2' ],
+243 silly audit   loupe: [ '3.2.1' ],
+243 silly audit   'lucide-react': [ '0.487.0' ],
+243 silly audit   'magic-string': [ '0.30.21' ],
+243 silly audit   mammoth: [ '1.12.0' ],
+243 silly audit   'math-intrinsics': [ '1.1.0' ],
+243 silly audit   merge2: [ '1.4.1' ],
+243 silly audit   micromatch: [ '4.0.8' ],
+243 silly audit   'mime-db': [ '1.52.0' ],
+243 silly audit   'mime-types': [ '2.1.35' ],
+243 silly audit   minimist: [ '1.2.8' ],
+243 silly audit   'motion-dom': [ '12.38.0' ],
+243 silly audit   'motion-utils': [ '12.36.0' ],
+243 silly audit   ms: [ '2.1.3' ],
+243 silly audit   mustache: [ '4.2.0' ],
+243 silly audit   mz: [ '2.7.0' ],
+243 silly audit   nanoid: [ '3.3.12' ],
+243 silly audit   'napi-postinstall': [ '0.3.4' ],
+243 silly audit   'natural-compare': [ '1.4.0' ],
+243 silly audit   postcss: [ '8.5.14', '8.4.31' ],
+243 silly audit   'node-domexception': [ '1.0.0' ],
+243 silly audit   'node-ensure': [ '0.0.0' ],
+243 silly audit   'node-exports-info': [ '1.6.0' ],
+243 silly audit   'node-fetch': [ '2.7.0' ],
+243 silly audit   'node-fetch-native': [ '1.6.7' ],
+243 silly audit   'node-releases': [ '2.0.44' ],
+243 silly audit   nodemailer: [ '6.10.1' ],
+243 silly audit   'normalize-path': [ '3.0.0' ],
+243 silly audit   nypm: [ '0.6.6' ],
+243 silly audit   'object-assign': [ '4.1.1' ],
+243 silly audit   'object-hash': [ '3.0.0' ],
+243 silly audit   'object-inspect': [ '1.13.4' ],
+243 silly audit   'object-keys': [ '1.1.1' ],
+243 silly audit   'object.assign': [ '4.1.7' ],
+243 silly audit   'object.entries': [ '1.1.9' ],
+243 silly audit   'object.fromentries': [ '2.0.8' ],
+243 silly audit   'object.groupby': [ '1.0.3' ],
+243 silly audit   'object.values': [ '1.2.1' ],
+243 silly audit   ohash: [ '2.0.11' ],
+243 silly audit   once: [ '1.4.0' ],
+243 silly audit   openai: [ '4.104.0' ],
+243 silly audit   'undici-types': [ '5.26.5', '6.21.0' ],
+243 silly audit   option: [ '0.2.4' ],
+243 silly audit   optionator: [ '0.9.4' ],
+243 silly audit   'own-keys': [ '1.0.1' ],
+243 silly audit   'p-finally': [ '1.0.0' ],
+243 silly audit   'p-limit': [ '3.1.0' ],
+243 silly audit   'p-locate': [ '5.0.0' ],
+243 silly audit   'p-queue': [ '6.6.2' ],
+243 silly audit   'p-retry': [ '4.6.2' ],
+243 silly audit   'p-timeout': [ '3.2.0' ],
+243 silly audit   pako: [ '1.0.11', '0.2.9' ],
+243 silly audit   'parent-module': [ '1.0.1' ],
+243 silly audit   'path-exists': [ '4.0.0' ],
+243 silly audit   'path-is-absolute': [ '1.0.1' ],
+243 silly audit   'path-key': [ '3.1.1' ],
+243 silly audit   'path-parse': [ '1.0.7' ],
+243 silly audit   pathe: [ '2.0.3' ],
+243 silly audit   pathval: [ '2.0.1' ],
+243 silly audit   'pdf-parse': [ '1.1.4' ],
+243 silly audit   pdfkit: [ '0.16.0' ],
+243 silly audit   'perfect-debounce': [ '1.0.0' ],
+243 silly audit   picocolors: [ '1.1.1' ],
+243 silly audit   picomatch: [ '2.3.2', '4.0.4' ],
+243 silly audit   pify: [ '2.3.0' ],
+243 silly audit   pirates: [ '4.0.7' ],
+243 silly audit   'pkg-types': [ '2.3.1' ],
+243 silly audit   'png-js': [ '1.1.0' ],
+243 silly audit   'possible-typed-array-names': [ '1.1.0' ],
+243 silly audit   'postcss-import': [ '15.1.0' ],
+243 silly audit   resolve: [ '1.22.12', '2.0.0-next.6' ],
+243 silly audit   'postcss-js': [ '4.1.0' ],
+243 silly audit   'postcss-load-config': [ '6.0.1' ],
+243 silly audit   'postcss-nested': [ '6.2.0' ],
+243 silly audit   'postcss-selector-parser': [ '6.1.2' ],
+243 silly audit   'postcss-value-parser': [ '4.2.0' ],
+243 silly audit   'prelude-ls': [ '1.2.1' ],
+243 silly audit   prisma: [ '6.19.3' ],
+243 silly audit   'process-nextick-args': [ '2.0.1' ],
+243 silly audit   'prop-types': [ '15.8.1' ],
+243 silly audit   punycode: [ '2.3.1' ],
+243 silly audit   'pure-rand': [ '6.1.0' ],
+243 silly audit   'queue-microtask': [ '1.2.3' ],
+243 silly audit   rc9: [ '2.1.2' ],
+243 silly audit   react: [ '18.3.1' ],
+243 silly audit   'react-dom': [ '18.3.1' ],
+243 silly audit   'react-is': [ '16.13.1', '18.3.1' ],
+243 silly audit   'react-smooth': [ '4.0.4' ],
+243 silly audit   'react-transition-group': [ '4.4.5' ],
+243 silly audit   'read-cache': [ '1.0.0' ],
+243 silly audit   'readable-stream': [ '2.3.8' ],
+243 silly audit   readdirp: [ '4.1.2', '3.6.0' ],
+243 silly audit   recharts: [ '2.15.4' ],
+243 silly audit   'recharts-scale': [ '0.4.5' ],
+243 silly audit   'reflect.getprototypeof': [ '1.0.10' ],
+243 silly audit   'regexp.prototype.flags': [ '1.5.4' ],
+243 silly audit   'resolve-from': [ '4.0.0' ],
+243 silly audit   'resolve-pkg-maps': [ '1.0.0' ],
+243 silly audit   restructure: [ '3.0.2' ],
+243 silly audit   retry: [ '0.13.1' ],
+243 silly audit   reusify: [ '1.1.0' ],
+243 silly audit   rimraf: [ '3.0.2' ],
+243 silly audit   rollup: [ '4.60.4' ],
+243 silly audit   'run-parallel': [ '1.2.0' ],
+243 silly audit   'safe-array-concat': [ '1.1.4' ],
+243 silly audit   'safe-buffer': [ '5.1.2' ],
+243 silly audit   'safe-push-apply': [ '1.0.0' ],
+243 silly audit   'safe-regex-test': [ '1.1.0' ],
+243 silly audit   scheduler: [ '0.23.2' ],
+243 silly audit   'set-function-length': [ '1.2.2' ],
+243 silly audit   'set-function-name': [ '2.0.2' ],
+243 silly audit   'set-proto': [ '1.0.0' ],
+243 silly audit   setimmediate: [ '1.0.5' ],
+243 silly audit   'shebang-command': [ '2.0.0' ],
+243 silly audit   'shebang-regex': [ '3.0.0' ],
+243 silly audit   'side-channel': [ '1.1.0' ],
+243 silly audit   'side-channel-list': [ '1.0.1' ],
+243 silly audit   'side-channel-map': [ '1.0.1' ],
+243 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+243 silly audit   siginfo: [ '2.0.0' ],
+243 silly audit   'simple-wcswidth': [ '1.1.2' ],
+243 silly audit   'source-map-js': [ '1.2.1' ],
+243 silly audit   'sprintf-js': [ '1.0.3' ],
+243 silly audit   ssf: [ '0.11.2' ],
+243 silly audit   'stable-hash': [ '0.0.5' ],
+243 silly audit   stackback: [ '0.0.2' ],
+243 silly audit   'std-env': [ '3.10.0' ],
+243 silly audit   'stop-iteration-iterator': [ '1.1.0' ],
+243 silly audit   streamsearch: [ '1.1.0' ],
+243 silly audit   string_decoder: [ '1.1.1' ],
+243 silly audit   'string.prototype.includes': [ '2.0.1' ],
+243 silly audit   'string.prototype.matchall': [ '4.0.12' ],
+243 silly audit   'string.prototype.repeat': [ '1.0.0' ],
+243 silly audit   'string.prototype.trim': [ '1.2.10' ],
+243 silly audit   'string.prototype.trimend': [ '1.0.9' ],
+243 silly audit   'string.prototype.trimstart': [ '1.0.8' ],
+243 silly audit   'strip-bom': [ '3.0.0' ],
+243 silly audit   'strip-json-comments': [ '3.1.1' ],
+243 silly audit   'strip-literal': [ '3.1.0' ],
+243 silly audit   'styled-jsx': [ '5.1.1' ],
+243 silly audit   sucrase: [ '3.35.1' ],
+243 silly audit   'supports-color': [ '7.2.0' ],
+243 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+243 silly audit   'tailwind-merge': [ '3.6.0' ],
+243 silly audit   tailwindcss: [ '3.4.19' ],
+243 silly audit   'text-table': [ '0.2.0' ],
+243 silly audit   thenify: [ '3.3.1' ],
+243 silly audit   'thenify-all': [ '1.6.0' ],
+243 silly audit   'tiny-inflate': [ '1.0.3' ],
+243 silly audit   'tiny-invariant': [ '1.3.3' ],
+243 silly audit   tinybench: [ '2.9.0' ],
+243 silly audit   tinyexec: [ '1.1.2', '0.3.2' ],
+243 silly audit   tinyglobby: [ '0.2.16' ],
+243 silly audit   fdir: [ '6.5.0' ],
+243 silly audit   tinypool: [ '1.1.1' ],
+243 silly audit   tinyrainbow: [ '2.0.0' ],
+243 silly audit   tinyspy: [ '4.0.4' ],
+243 silly audit   'to-regex-range': [ '5.0.1' ],
+243 silly audit   tr46: [ '0.0.3' ],
+243 silly audit   'ts-api-utils': [ '2.5.0' ],
+243 silly audit   'ts-interface-checker': [ '0.1.13' ],
+243 silly audit   'tsconfig-paths': [ '3.15.0' ],
+243 silly audit   tslib: [ '2.8.1' ],
+243 silly audit   tsx: [ '4.22.0' ],
+243 silly audit   'type-check': [ '0.4.0' ],
+243 silly audit   'type-fest': [ '0.20.2' ],
+243 silly audit   'typed-array-buffer': [ '1.0.3' ],
+243 silly audit   'typed-array-byte-length': [ '1.0.3' ],
+243 silly audit   'typed-array-byte-offset': [ '1.0.4' ],
+243 silly audit   'typed-array-length': [ '1.0.7' ],
+243 silly audit   typescript: [ '5.9.3' ],
+243 silly audit   'unbox-primitive': [ '1.1.0' ],
+243 silly audit   underscore: [ '1.13.8' ],
+243 silly audit   'unicode-properties': [ '1.4.1' ],
+243 silly audit   'unicode-trie': [ '2.0.0' ],
+243 silly audit   'unrs-resolver': [ '1.11.1' ],
+243 silly audit   'update-browserslist-db': [ '1.2.3' ],
+243 silly audit   'uri-js': [ '4.4.1' ],
+243 silly audit   'util-deprecate': [ '1.0.2' ],
+243 silly audit   uuid: [ '10.0.0' ],
+243 silly audit   'victory-vendor': [ '36.9.2' ],
+243 silly audit   vite: [ '6.4.2' ],
+243 silly audit   'vite-node': [ '3.2.4' ],
+243 silly audit   vitest: [ '3.2.4' ],
+243 silly audit   'web-streams-polyfill': [ '4.0.0-beta.3' ],
+243 silly audit   'webidl-conversions': [ '3.0.1' ],
+243 silly audit   'whatwg-url': [ '5.0.0' ],
+243 silly audit   which: [ '2.0.2' ],
+243 silly audit   'which-boxed-primitive': [ '1.1.1' ],
+243 silly audit   'which-builtin-type': [ '1.2.1' ],
+243 silly audit   'which-collection': [ '1.0.2' ],
+243 silly audit   'which-typed-array': [ '1.1.20' ],
+243 silly audit   'why-is-node-running': [ '2.3.0' ],
+243 silly audit   wmf: [ '1.0.2' ],
+243 silly audit   word: [ '0.3.0' ],
+243 silly audit   'word-wrap': [ '1.2.5' ],
+243 silly audit   wrappy: [ '1.0.2' ],
+243 silly audit   xlsx: [ '0.18.5' ],
+243 silly audit   xmlbuilder: [ '10.1.1' ],
+243 silly audit   'yocto-queue': [ '0.1.0' ],
+243 silly audit   zod: [ '3.25.76' ],
+243 silly audit   'zod-to-json-schema': [ '3.25.2' ],
+243 silly audit   'eslint-config-next': [ '14.2.35' ],
+243 silly audit   next: [ '14.2.35' ],
+243 silly audit   '@next/eslint-plugin-next': [ '14.2.35' ],
+243 silly audit   'foreground-child': [ '3.3.1' ],
+243 silly audit   jackspeak: [ '2.3.6' ],
+243 silly audit   minipass: [ '7.1.3' ],
+243 silly audit   'path-scurry': [ '1.11.1' ],
+243 silly audit   'signal-exit': [ '4.1.0' ],
+243 silly audit   '@isaacs/cliui': [ '8.0.2' ],
+243 silly audit   '@pkgjs/parseargs': [ '0.11.0' ],
+243 silly audit   'string-width': [ '5.1.2', '4.2.3' ],
+243 silly audit   'wrap-ansi': [ '8.1.0', '7.0.0' ],
+243 silly audit   '@next/env': [ '14.2.35' ],
+243 silly audit   '@next/swc-darwin-arm64': [ '14.2.33' ],
+243 silly audit   '@next/swc-darwin-x64': [ '14.2.33' ],
+243 silly audit   '@next/swc-linux-arm64-gnu': [ '14.2.33' ],
+243 silly audit   '@next/swc-linux-arm64-musl': [ '14.2.33' ],
+243 silly audit   '@next/swc-linux-x64-gnu': [ '14.2.33' ],
+243 silly audit   '@next/swc-linux-x64-musl': [ '14.2.33' ],
+243 silly audit   '@next/swc-win32-arm64-msvc': [ '14.2.33' ],
+243 silly audit   '@next/swc-win32-ia32-msvc': [ '14.2.33' ],
+243 silly audit   '@next/swc-win32-x64-msvc': [ '14.2.33' ],
+243 silly audit   'lru-cache': [ '10.4.3' ],
+243 silly audit   eastasianwidth: [ '0.2.0' ],
+243 silly audit   'is-fullwidth-code-point': [ '3.0.0' ]
+243 silly audit }
+244 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@next\swc-win32-ia32-msvc
+245 silly reify mark deleted [
+245 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\swc-win32-ia32-msvc'
+245 silly reify ]
+246 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@next\swc-win32-arm64-msvc
+247 silly reify mark deleted [
+247 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\swc-win32-arm64-msvc'
+247 silly reify ]
+248 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@next\swc-linux-x64-musl
+249 silly reify mark deleted [
+249 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\swc-linux-x64-musl'
+249 silly reify ]
+250 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@next\swc-linux-x64-gnu
+251 silly reify mark deleted [
+251 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\swc-linux-x64-gnu'
+251 silly reify ]
+252 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@next\swc-linux-arm64-musl
+253 silly reify mark deleted [
+253 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\swc-linux-arm64-musl'
+253 silly reify ]
+254 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@next\swc-linux-arm64-gnu
+255 silly reify mark deleted [
+255 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\swc-linux-arm64-gnu'
+255 silly reify ]
+256 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@next\swc-darwin-x64
+257 silly reify mark deleted [
+257 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\swc-darwin-x64'
+257 silly reify ]
+258 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@next\swc-darwin-arm64
+259 silly reify mark deleted [
+259 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@next\\swc-darwin-arm64'
+259 silly reify ]
+260 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\fsevents
+261 silly reify mark deleted [
+261 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\fsevents'
+261 silly reify ]
+262 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-win32-ia32-msvc
+263 silly reify mark deleted [
+263 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-win32-ia32-msvc'
+263 silly reify ]
+264 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-win32-arm64-msvc
+265 silly reify mark deleted [
+265 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-win32-arm64-msvc'
+265 silly reify ]
+266 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-wasm32-wasi
+267 silly reify mark deleted [
+267 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-wasm32-wasi'
+267 silly reify ]
+268 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@napi-rs\wasm-runtime
+269 silly reify mark deleted [
+269 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@napi-rs\\wasm-runtime'
+269 silly reify ]
+270 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@emnapi\core
+271 silly reify mark deleted [
+271 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@emnapi\\core'
+271 silly reify ]
+272 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@emnapi\runtime
+273 silly reify mark deleted [
+273 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@emnapi\\runtime'
+273 silly reify ]
+274 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@tybys\wasm-util
+275 silly reify mark deleted [
+275 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@tybys\\wasm-util'
+275 silly reify ]
+276 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@emnapi\wasi-threads
+277 silly reify mark deleted [
+277 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@emnapi\\wasi-threads'
+277 silly reify ]
+278 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-linux-x64-musl
+279 silly reify mark deleted [
+279 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-linux-x64-musl'
+279 silly reify ]
+280 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-linux-x64-gnu
+281 silly reify mark deleted [
+281 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-linux-x64-gnu'
+281 silly reify ]
+282 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-linux-s390x-gnu
+283 silly reify mark deleted [
+283 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-linux-s390x-gnu'
+283 silly reify ]
+284 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-linux-riscv64-musl
+285 silly reify mark deleted [
+285 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-linux-riscv64-musl'
+285 silly reify ]
+286 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-linux-riscv64-gnu
+287 silly reify mark deleted [
+287 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-linux-riscv64-gnu'
+287 silly reify ]
+288 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-linux-ppc64-gnu
+289 silly reify mark deleted [
+289 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-linux-ppc64-gnu'
+289 silly reify ]
+290 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-linux-arm64-musl
+291 silly reify mark deleted [
+291 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-linux-arm64-musl'
+291 silly reify ]
+292 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-linux-arm64-gnu
+293 silly reify mark deleted [
+293 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-linux-arm64-gnu'
+293 silly reify ]
+294 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-linux-arm-musleabihf
+295 silly reify mark deleted [
+295 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-linux-arm-musleabihf'
+295 silly reify ]
+296 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-linux-arm-gnueabihf
+297 silly reify mark deleted [
+297 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-linux-arm-gnueabihf'
+297 silly reify ]
+298 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-freebsd-x64
+299 silly reify mark deleted [
+299 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-freebsd-x64'
+299 silly reify ]
+300 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-darwin-x64
+301 silly reify mark deleted [
+301 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-darwin-x64'
+301 silly reify ]
+302 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-darwin-arm64
+303 silly reify mark deleted [
+303 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-darwin-arm64'
+303 silly reify ]
+304 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-android-arm64
+305 silly reify mark deleted [
+305 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-android-arm64'
+305 silly reify ]
+306 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@unrs\resolver-binding-android-arm-eabi
+307 silly reify mark deleted [
+307 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@unrs\\resolver-binding-android-arm-eabi'
+307 silly reify ]
+308 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-win32-ia32-msvc
+309 silly reify mark deleted [
+309 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-win32-ia32-msvc'
+309 silly reify ]
+310 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-win32-arm64-msvc
+311 silly reify mark deleted [
+311 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-win32-arm64-msvc'
+311 silly reify ]
+312 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-openharmony-arm64
+313 silly reify mark deleted [
+313 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-openharmony-arm64'
+313 silly reify ]
+314 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-openbsd-x64
+315 silly reify mark deleted [
+315 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-openbsd-x64'
+315 silly reify ]
+316 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-linux-x64-musl
+317 silly reify mark deleted [
+317 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-linux-x64-musl'
+317 silly reify ]
+318 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-linux-x64-gnu
+319 silly reify mark deleted [
+319 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-linux-x64-gnu'
+319 silly reify ]
+320 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-linux-s390x-gnu
+321 silly reify mark deleted [
+321 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-linux-s390x-gnu'
+321 silly reify ]
+322 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-linux-riscv64-musl
+323 silly reify mark deleted [
+323 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-linux-riscv64-musl'
+323 silly reify ]
+324 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-linux-riscv64-gnu
+325 silly reify mark deleted [
+325 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-linux-riscv64-gnu'
+325 silly reify ]
+326 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-linux-ppc64-musl
+327 silly reify mark deleted [
+327 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-linux-ppc64-musl'
+327 silly reify ]
+328 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-linux-ppc64-gnu
+329 silly reify mark deleted [
+329 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-linux-ppc64-gnu'
+329 silly reify ]
+330 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-linux-loong64-musl
+331 silly reify mark deleted [
+331 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-linux-loong64-musl'
+331 silly reify ]
+332 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-linux-loong64-gnu
+333 silly reify mark deleted [
+333 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-linux-loong64-gnu'
+333 silly reify ]
+334 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-linux-arm64-musl
+335 silly reify mark deleted [
+335 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-linux-arm64-musl'
+335 silly reify ]
+336 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-linux-arm64-gnu
+337 silly reify mark deleted [
+337 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-linux-arm64-gnu'
+337 silly reify ]
+338 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-linux-arm-musleabihf
+339 silly reify mark deleted [
+339 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-linux-arm-musleabihf'
+339 silly reify ]
+340 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-linux-arm-gnueabihf
+341 silly reify mark deleted [
+341 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf'
+341 silly reify ]
+342 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-freebsd-x64
+343 silly reify mark deleted [
+343 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-freebsd-x64'
+343 silly reify ]
+344 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-freebsd-arm64
+345 silly reify mark deleted [
+345 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-freebsd-arm64'
+345 silly reify ]
+346 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-darwin-x64
+347 silly reify mark deleted [
+347 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-darwin-x64'
+347 silly reify ]
+348 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-darwin-arm64
+349 silly reify mark deleted [
+349 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-darwin-arm64'
+349 silly reify ]
+350 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-android-arm64
+351 silly reify mark deleted [
+351 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-android-arm64'
+351 silly reify ]
+352 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@rollup\rollup-android-arm-eabi
+353 silly reify mark deleted [
+353 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@rollup\\rollup-android-arm-eabi'
+353 silly reify ]
+354 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\win32-ia32
+355 silly reify mark deleted [
+355 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\win32-ia32'
+355 silly reify ]
+356 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\win32-arm64
+357 silly reify mark deleted [
+357 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\win32-arm64'
+357 silly reify ]
+358 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\sunos-x64
+359 silly reify mark deleted [
+359 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\sunos-x64'
+359 silly reify ]
+360 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\openharmony-arm64
+361 silly reify mark deleted [
+361 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\openharmony-arm64'
+361 silly reify ]
+362 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\openbsd-x64
+363 silly reify mark deleted [
+363 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\openbsd-x64'
+363 silly reify ]
+364 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\openbsd-arm64
+365 silly reify mark deleted [
+365 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\openbsd-arm64'
+365 silly reify ]
+366 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\netbsd-x64
+367 silly reify mark deleted [
+367 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\netbsd-x64'
+367 silly reify ]
+368 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\netbsd-arm64
+369 silly reify mark deleted [
+369 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\netbsd-arm64'
+369 silly reify ]
+370 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\linux-x64
+371 silly reify mark deleted [
+371 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\linux-x64'
+371 silly reify ]
+372 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\linux-s390x
+373 silly reify mark deleted [
+373 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\linux-s390x'
+373 silly reify ]
+374 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\linux-riscv64
+375 silly reify mark deleted [
+375 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\linux-riscv64'
+375 silly reify ]
+376 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\linux-ppc64
+377 silly reify mark deleted [
+377 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\linux-ppc64'
+377 silly reify ]
+378 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\linux-mips64el
+379 silly reify mark deleted [
+379 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\linux-mips64el'
+379 silly reify ]
+380 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\linux-loong64
+381 silly reify mark deleted [
+381 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\linux-loong64'
+381 silly reify ]
+382 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\linux-ia32
+383 silly reify mark deleted [
+383 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\linux-ia32'
+383 silly reify ]
+384 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\linux-arm64
+385 silly reify mark deleted [
+385 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\linux-arm64'
+385 silly reify ]
+386 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\linux-arm
+387 silly reify mark deleted [
+387 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\linux-arm'
+387 silly reify ]
+388 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\freebsd-x64
+389 silly reify mark deleted [
+389 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\freebsd-x64'
+389 silly reify ]
+390 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\freebsd-arm64
+391 silly reify mark deleted [
+391 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\freebsd-arm64'
+391 silly reify ]
+392 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\darwin-x64
+393 silly reify mark deleted [
+393 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\darwin-x64'
+393 silly reify ]
+394 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\darwin-arm64
+395 silly reify mark deleted [
+395 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\darwin-arm64'
+395 silly reify ]
+396 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\android-x64
+397 silly reify mark deleted [
+397 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\android-x64'
+397 silly reify ]
+398 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\android-arm64
+399 silly reify mark deleted [
+399 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\android-arm64'
+399 silly reify ]
+400 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\android-arm
+401 silly reify mark deleted [
+401 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\android-arm'
+401 silly reify ]
+402 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\@esbuild\aix-ppc64
+403 silly reify mark deleted [
+403 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\@esbuild\\aix-ppc64'
+403 silly reify ]
+404 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\win32-ia32
+405 silly reify mark deleted [
+405 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\win32-ia32'
+405 silly reify ]
+406 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\win32-arm64
+407 silly reify mark deleted [
+407 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\win32-arm64'
+407 silly reify ]
+408 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\sunos-x64
+409 silly reify mark deleted [
+409 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\sunos-x64'
+409 silly reify ]
+410 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\openharmony-arm64
+411 silly reify mark deleted [
+411 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\openharmony-arm64'
+411 silly reify ]
+412 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\openbsd-x64
+413 silly reify mark deleted [
+413 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\openbsd-x64'
+413 silly reify ]
+414 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\openbsd-arm64
+415 silly reify mark deleted [
+415 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\openbsd-arm64'
+415 silly reify ]
+416 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\netbsd-x64
+417 silly reify mark deleted [
+417 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\netbsd-x64'
+417 silly reify ]
+418 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\netbsd-arm64
+419 silly reify mark deleted [
+419 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\netbsd-arm64'
+419 silly reify ]
+420 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\linux-x64
+421 silly reify mark deleted [
+421 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\linux-x64'
+421 silly reify ]
+422 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\linux-s390x
+423 silly reify mark deleted [
+423 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\linux-s390x'
+423 silly reify ]
+424 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\linux-riscv64
+425 silly reify mark deleted [
+425 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\linux-riscv64'
+425 silly reify ]
+426 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\linux-ppc64
+427 silly reify mark deleted [
+427 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\linux-ppc64'
+427 silly reify ]
+428 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\linux-mips64el
+429 silly reify mark deleted [
+429 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\linux-mips64el'
+429 silly reify ]
+430 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\linux-loong64
+431 silly reify mark deleted [
+431 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\linux-loong64'
+431 silly reify ]
+432 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\linux-ia32
+433 silly reify mark deleted [
+433 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\linux-ia32'
+433 silly reify ]
+434 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\linux-arm64
+435 silly reify mark deleted [
+435 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\linux-arm64'
+435 silly reify ]
+436 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\linux-arm
+437 silly reify mark deleted [
+437 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\linux-arm'
+437 silly reify ]
+438 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\freebsd-x64
+439 silly reify mark deleted [
+439 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\freebsd-x64'
+439 silly reify ]
+440 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\freebsd-arm64
+441 silly reify mark deleted [
+441 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\freebsd-arm64'
+441 silly reify ]
+442 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\darwin-x64
+443 silly reify mark deleted [
+443 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\darwin-x64'
+443 silly reify ]
+444 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\darwin-arm64
+445 silly reify mark deleted [
+445 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\darwin-arm64'
+445 silly reify ]
+446 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\android-x64
+447 silly reify mark deleted [
+447 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\android-x64'
+447 silly reify ]
+448 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\android-arm64
+449 silly reify mark deleted [
+449 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\android-arm64'
+449 silly reify ]
+450 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\android-arm
+451 silly reify mark deleted [
+451 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\android-arm'
+451 silly reify ]
+452 verbose reify failed optional dependency C:\Users\HP\Desktop\Canara-Bank-Hackathon\node_modules\vite\node_modules\@esbuild\aix-ppc64
+453 silly reify mark deleted [
+453 silly reify   'C:\\Users\\HP\\Desktop\\Canara-Bank-Hackathon\\node_modules\\vite\\node_modules\\@esbuild\\aix-ppc64'
+453 silly reify ]
+454 silly tarball no local data for @next/env@https://registry.npmjs.org/@next/env/-/env-14.2.35.tgz. Extracting by manifest.
+455 silly tarball no local data for @next/swc-win32-x64-msvc@https://registry.npmjs.org/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-14.2.33.tgz. Extracting by manifest.
+456 silly tarball no local data for @next/eslint-plugin-next@https://registry.npmjs.org/@next/eslint-plugin-next/-/eslint-plugin-next-14.2.35.tgz. Extracting by manifest.
+457 silly tarball no local data for eslint-config-next@https://registry.npmjs.org/eslint-config-next/-/eslint-config-next-14.2.35.tgz. Extracting by manifest.
+458 silly tarball no local data for next@https://registry.npmjs.org/next/-/next-14.2.35.tgz. Extracting by manifest.
+459 http fetch GET 200 https://registry.npmjs.org/eslint-config-next/-/eslint-config-next-14.2.35.tgz 111ms (cache miss)
+460 http fetch GET 200 https://registry.npmjs.org/@next/env/-/env-14.2.35.tgz 319ms (cache miss)
+461 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 344ms
+462 silly audit report {
+462 silly audit report   diff: [
+462 silly audit report     {
+462 silly audit report       id: 1112706,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-73rr-hh4g-fpgx',
+462 silly audit report       title: 'jsdiff has a Denial of Service vulnerability in parsePatch and applyPatch',
+462 silly audit report       severity: 'low',
+462 silly audit report       vulnerable_versions: '>=6.0.0 <8.0.3',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     }
+462 silly audit report   ],
+462 silly audit report   glob: [
+462 silly audit report     {
+462 silly audit report       id: 1109842,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-5j98-mcp5-4vw2',
+462 silly audit report       title: 'glob CLI: Command injection via -c/--cmd executes matches with shell:true',
+462 silly audit report       severity: 'high',
+462 silly audit report       vulnerable_versions: '>=10.2.0 <10.5.0',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     }
+462 silly audit report   ],
+462 silly audit report   langsmith: [
+462 silly audit report     {
+462 silly audit report       id: 1118734,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-3644-q5cj-c5c7',
+462 silly audit report       title: 'LangSmith SDK: Public prompt pull deserializes untrusted manifests without trust boundary warning',
+462 silly audit report       severity: 'high',
+462 silly audit report       vulnerable_versions: '<0.6.0',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1113091,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-v34v-rq6j-cj6p',
+462 silly audit report       title: 'LangSmith Client SDK Affected by Server-Side Request Forgery via Tracing Header Injection',
+462 silly audit report       severity: 'moderate',
+462 silly audit report       vulnerable_versions: '>=0.3.41 <0.4.6',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1116472,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-fw9q-39r9-c252',
+462 silly audit report       title: 'LangSmith Client SDKs has Prototype Pollution in langsmith-sdk via Incomplete `__proto__` Guard in Internal lodash `set()`',
+462 silly audit report       severity: 'moderate',
+462 silly audit report       vulnerable_versions: '<=0.5.17',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1117058,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-rr7j-v2q5-chgv',
+462 silly audit report       title: 'LangSmith SDK: Streaming token events bypass output redaction',
+462 silly audit report       severity: 'moderate',
+462 silly audit report       vulnerable_versions: '<=0.5.18',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     }
+462 silly audit report   ],
+462 silly audit report   postcss: [
+462 silly audit report     {
+462 silly audit report       id: 1117015,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-qx2v-qp2m-jg93',
+462 silly audit report       title: 'PostCSS has XSS via Unescaped </style> in its CSS Stringify Output',
+462 silly audit report       severity: 'moderate',
+462 silly audit report       vulnerable_versions: '<8.5.10',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     }
+462 silly audit report   ],
+462 silly audit report   nodemailer: [
+462 silly audit report     {
+462 silly audit report       id: 1109804,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-mm7p-fcc7-pg87',
+462 silly audit report       title: 'Nodemailer: Email to an unintended domain can occur due to Interpretation Conflict',
+462 silly audit report       severity: 'moderate',
+462 silly audit report       vulnerable_versions: '<7.0.7',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1113165,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-rcmh-qjqh-p98v',
+462 silly audit report       title: 'Nodemailer’s addressparser is vulnerable to DoS caused by recursive calls',
+462 silly audit report       severity: 'high',
+462 silly audit report       vulnerable_versions: '<=7.0.10',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1115470,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-c7w3-x93f-qmm8',
+462 silly audit report       title: 'Nodemailer has SMTP command injection due to unsanitized `envelope.size` parameter',
+462 silly audit report       severity: 'low',
+462 silly audit report       vulnerable_versions: '<8.0.4',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1116270,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-vvjj-xcjg-gr5g',
+462 silly audit report       title: 'Nodemailer Vulnerable to SMTP Command Injection via CRLF in Transport name Option (EHLO/HELO) ',
+462 silly audit report       severity: 'moderate',
+462 silly audit report       vulnerable_versions: '<=8.0.4',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     }
+462 silly audit report   ],
+462 silly audit report   xlsx: [
+462 silly audit report     {
+462 silly audit report       id: 1108110,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-4r6h-8v6p-xvw6',
+462 silly audit report       title: 'Prototype Pollution in sheetJS',
+462 silly audit report       severity: 'high',
+462 silly audit report       vulnerable_versions: '<0.19.3',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1108111,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-5pgg-2g8v-p4x9',
+462 silly audit report       title: 'SheetJS Regular Expression Denial of Service (ReDoS)',
+462 silly audit report       severity: 'high',
+462 silly audit report       vulnerable_versions: '<0.20.2',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     }
+462 silly audit report   ],
+462 silly audit report   next: [
+462 silly audit report     {
+462 silly audit report       id: 1117931,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-8h8q-6873-q5fj',
+462 silly audit report       title: 'Next.js Vulnerable to Denial of Service with Server Components',
+462 silly audit report       severity: 'high',
+462 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.16',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1118942,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-3g8h-86w9-wvmq',
+462 silly audit report       title: "Next.js's Middleware / Proxy redirects can be cache-poisoned",
+462 silly audit report       severity: 'low',
+462 silly audit report       vulnerable_versions: '>=12.2.0 <15.5.16',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1118944,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-ffhc-5mcf-pf4q',
+462 silly audit report       title: 'Next.js vulnerable to cross-site scripting in App Router applications using CSP nonces',
+462 silly audit report       severity: 'moderate',
+462 silly audit report       vulnerable_versions: '>=13.4.0 <15.5.16',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1118946,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-vfv6-92ff-j949',
+462 silly audit report       title: 'Next.js vulnerable to cache poisoning via collisions in React Server Component cache-busting',
+462 silly audit report       severity: 'low',
+462 silly audit report       vulnerable_versions: '>=13.4.6 <15.5.16',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1118948,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-gx5p-jg67-6x7h',
+462 silly audit report       title: 'Next.js has cross-site scripting in beforeInteractive scripts with untrusted input',
+462 silly audit report       severity: 'moderate',
+462 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.16',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1118952,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-h64f-5h5j-jqjh',
+462 silly audit report       title: 'Next.js has a Denial of Service in the Image Optimization API',
+462 silly audit report       severity: 'moderate',
+462 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.16',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1118954,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-c4j6-fc7j-m34r',
+462 silly audit report       title: 'Next.js vulnerable to server-side request forgery in applications using WebSocket upgrades',
+462 silly audit report       severity: 'high',
+462 silly audit report       vulnerable_versions: '>=13.4.13 <15.5.16',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1118958,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-wfc6-r584-vfw7',
+462 silly audit report       title: 'Next.js vulnerable to cache poisoning in React Server Component responses',
+462 silly audit report       severity: 'moderate',
+462 silly audit report       vulnerable_versions: '>=14.2.0 <15.5.16',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1118962,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-36qx-fr4f-26g5',
+462 silly audit report       title: 'Next.js has a Middleware / Proxy bypass in Pages Router applications using i18n',
+462 silly audit report       severity: 'high',
+462 silly audit report       vulnerable_versions: '>=12.2.0 <15.5.16',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1112593,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-9g9p-9gw9-jx7f',
+462 silly audit report       title: 'Next.js self-hosted applications vulnerable to DoS via Image Optimizer remotePatterns configuration',
+462 silly audit report       severity: 'moderate',
+462 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.10',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1112653,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-h25m-26qc-wcjf',
+462 silly audit report       title: 'Next.js HTTP request deserialization can lead to DoS when using insecure React Server Components',
+462 silly audit report       severity: 'high',
+462 silly audit report       vulnerable_versions: '>=13.0.0 <15.0.8',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1114897,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-ggv3-7p47-pfv8',
+462 silly audit report       title: 'Next.js: HTTP request smuggling in rewrites',
+462 silly audit report       severity: 'moderate',
+462 silly audit report       vulnerable_versions: '>=9.5.0 <15.5.13',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1114940,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-3x4c-7xq6-9pq8',
+462 silly audit report       title: 'Next.js: Unbounded next/image disk cache growth can exhaust storage',
+462 silly audit report       severity: 'moderate',
+462 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.14',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     },
+462 silly audit report     {
+462 silly audit report       id: 1116376,
+462 silly audit report       url: 'https://github.com/advisories/GHSA-q4gf-8mx6-v5v3',
+462 silly audit report       title: 'Next.js has a Denial of Service with Server Components',
+462 silly audit report       severity: 'high',
+462 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.15',
+462 silly audit report       cwe: [Array],
+462 silly audit report       cvss: [Object]
+462 silly audit report     }
+462 silly audit report   ]
+462 silly audit report }
+463 silly packumentCache corgi:https://registry.npmjs.org/diff cache-miss
+464 silly packumentCache corgi:https://registry.npmjs.org/glob cache-miss
+465 silly packumentCache corgi:https://registry.npmjs.org/langsmith cache-miss
+466 silly packumentCache corgi:https://registry.npmjs.org/postcss cache-miss
+467 silly packumentCache corgi:https://registry.npmjs.org/nodemailer cache-miss
+468 silly packumentCache corgi:https://registry.npmjs.org/xlsx cache-miss
+469 silly packumentCache corgi:https://registry.npmjs.org/next cache-miss
+470 http fetch GET 200 https://registry.npmjs.org/@next/eslint-plugin-next/-/eslint-plugin-next-14.2.35.tgz 435ms (cache miss)
+471 http fetch GET 200 https://registry.npmjs.org/xlsx 137ms (cache revalidated)
+472 silly packumentCache corgi:https://registry.npmjs.org/xlsx set size:134408 disposed:false
+473 http fetch GET 200 https://registry.npmjs.org/glob 156ms (cache revalidated)
+474 silly packumentCache corgi:https://registry.npmjs.org/glob set size:199194 disposed:false
+475 http fetch GET 200 https://registry.npmjs.org/langsmith 162ms (cache revalidated)
+476 silly packumentCache corgi:https://registry.npmjs.org/langsmith set size:739406 disposed:false
+477 http fetch GET 200 https://registry.npmjs.org/diff 183ms (cache revalidated)
+478 silly packumentCache corgi:https://registry.npmjs.org/diff set size:67741 disposed:false
+479 http fetch GET 200 https://registry.npmjs.org/next 220ms (cache revalidated)
+480 silly packumentCache corgi:https://registry.npmjs.org/next set size:24953692 disposed:false
+481 http fetch GET 200 https://registry.npmjs.org/postcss 833ms (cache revalidated)
+482 silly packumentCache corgi:https://registry.npmjs.org/postcss set size:343873 disposed:false
+483 http fetch GET 200 https://registry.npmjs.org/nodemailer 840ms (cache revalidated)
+484 silly packumentCache corgi:https://registry.npmjs.org/nodemailer set size:311791 disposed:false
+485 silly packumentCache corgi:https://registry.npmjs.org/@next%2feslint-plugin-next cache-miss
+486 http fetch GET 200 https://registry.npmjs.org/@next%2feslint-plugin-next 102ms (cache revalidated)
+487 silly packumentCache corgi:https://registry.npmjs.org/@next%2feslint-plugin-next set size:3218196 disposed:false
+488 silly packumentCache corgi:https://registry.npmjs.org/@langchain%2fcore cache-miss
+489 http fetch GET 200 https://registry.npmjs.org/@langchain%2fcore 87ms (cache revalidated)
+490 silly packumentCache corgi:https://registry.npmjs.org/@langchain%2fcore set size:454872 disposed:false
+491 silly packumentCache corgi:https://registry.npmjs.org/eslint-config-next cache-miss
+492 http fetch GET 200 https://registry.npmjs.org/eslint-config-next 87ms (cache revalidated)
+493 silly packumentCache corgi:https://registry.npmjs.org/eslint-config-next set size:3876118 disposed:false
+494 silly packumentCache corgi:https://registry.npmjs.org/@langchain%2fopenai cache-miss
+495 silly packumentCache corgi:https://registry.npmjs.org/@langchain%2ftextsplitters cache-miss
+496 http fetch GET 200 https://registry.npmjs.org/@langchain%2fopenai 571ms (cache revalidated)
+497 silly packumentCache corgi:https://registry.npmjs.org/@langchain%2fopenai set size:218765 disposed:false
+498 http fetch GET 200 https://registry.npmjs.org/@langchain%2ftextsplitters 1270ms (cache revalidated)
+499 silly packumentCache corgi:https://registry.npmjs.org/@langchain%2ftextsplitters set size:11165 disposed:false
+500 http fetch GET 200 https://registry.npmjs.org/next/-/next-14.2.35.tgz 14347ms (cache miss)
+501 http fetch GET 200 https://registry.npmjs.org/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-14.2.33.tgz 17167ms (cache miss)
+502 silly ADD
+503 silly ADD
+504 silly ADD
+505 silly ADD
+506 silly ADD
+507 silly ADD
+508 silly ADD
+509 silly ADD
+510 silly ADD
+511 silly ADD
+512 silly ADD
+513 silly ADD
+514 silly ADD
+515 silly ADD
+516 silly ADD
+517 silly ADD
+518 silly ADD
+519 silly ADD
+520 silly ADD
+521 silly ADD
+522 silly ADD
+523 silly ADD
+524 silly ADD
+525 silly ADD
+526 silly ADD
+527 silly ADD
+528 silly ADD
+529 silly ADD
+530 silly ADD
+531 silly ADD
+532 silly ADD
+533 silly ADD
+534 silly ADD
+535 silly ADD
+536 silly ADD
+537 silly ADD
+538 silly ADD
+539 silly ADD
+540 silly ADD
+541 silly ADD
+542 silly ADD
+543 silly ADD
+544 silly ADD
+545 silly ADD
+546 silly ADD
+547 silly ADD
+548 silly ADD
+549 silly ADD
+550 silly ADD
+551 silly ADD
+552 silly ADD
+553 silly ADD
+554 silly ADD
+555 silly ADD
+556 silly ADD
+557 silly ADD
+558 silly ADD
+559 silly ADD
+560 silly ADD
+561 silly ADD
+562 silly ADD
+563 silly ADD
+564 silly ADD
+565 silly ADD
+566 silly ADD
+567 silly ADD
+568 silly ADD
+569 silly ADD
+570 silly ADD
+571 silly ADD
+572 silly ADD
+573 silly ADD
+574 silly ADD
+575 silly ADD
+576 silly ADD
+577 silly ADD
+578 silly ADD
+579 silly ADD
+580 silly ADD
+581 silly ADD
+582 silly CHANGE node_modules/@next/eslint-plugin-next
+583 silly CHANGE node_modules/@next/swc-win32-x64-msvc
+584 silly CHANGE node_modules/@next/env
+585 silly ADD
+586 silly ADD
+587 silly ADD
+588 silly ADD
+589 silly ADD
+590 silly ADD
+591 silly ADD
+592 silly ADD
+593 silly ADD
+594 silly ADD
+595 silly ADD
+596 silly ADD
+597 silly ADD
+598 silly ADD
+599 silly ADD
+600 silly ADD
+601 silly ADD
+602 silly ADD
+603 silly ADD
+604 silly ADD
+605 silly ADD
+606 silly ADD
+607 silly ADD
+608 silly ADD
+609 silly ADD
+610 silly CHANGE node_modules/next
+611 silly CHANGE node_modules/eslint-config-next
+612 verbose cwd C:\Users\HP\Desktop\Canara-Bank-Hackathon
+613 verbose os Windows_NT 10.0.26200
+614 verbose node v20.18.0
+615 verbose npm  v10.8.2
+616 verbose exit 0
+617 info ok

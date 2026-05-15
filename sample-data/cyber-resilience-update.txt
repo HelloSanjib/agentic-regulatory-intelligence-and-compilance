@@ -1,0 +1,5 @@
+The regulator has issued a cyber resilience update covering privileged access, incident escalation, and evidence retention.
+
+Banks must implement privileged access reviews every quarter, maintain immutable logs for critical systems, and notify incidents within 6 hours.
+Cybersecurity, Operations, Risk, and Legal teams are expected to coordinate implementation.
+Immediate action is required for internet-facing payment systems, with control evidence retained for audit inspection.
