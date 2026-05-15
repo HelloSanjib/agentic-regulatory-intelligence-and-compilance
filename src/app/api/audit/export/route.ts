@@ -20,7 +20,7 @@ export async function GET(req: NextRequest) {
       metadata: JSON.stringify(log.metadata)
     }));
     if (format === "xlsx") {
-      return new NextResponse(createExcel(rows), {
+      return new NextResponse(createExcel(rows) as any, {
         headers: {
           "content-type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
           "content-disposition": 'attachment; filename="audit-log.xlsx"'
@@ -35,14 +35,14 @@ export async function GET(req: NextRequest) {
           body: `${row.actor} | ${row.entityType} | ${row.entityId}\n${row.metadata}`
         }))
       );
-      return new NextResponse(pdf, {
+      return new NextResponse(pdf as any, {
         headers: {
           "content-type": "application/pdf",
           "content-disposition": 'attachment; filename="audit-log.pdf"'
         }
       });
     }
-    return new NextResponse(createCsv(rows), {
+    return new NextResponse(createCsv(rows) as any, {
       headers: {
         "content-type": "text/csv",
         "content-disposition": 'attachment; filename="audit-log.csv"'
