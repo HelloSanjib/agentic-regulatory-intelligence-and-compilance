@@ -24,7 +24,7 @@ export async function logAudit({
       action,
       entityType,
       entityId,
-      metadata,
+      metadata: metadata as any,
       ipAddress: req?.headers.get("x-forwarded-for") ?? null,
       userAgent: req?.headers.get("user-agent") ?? null
     }
